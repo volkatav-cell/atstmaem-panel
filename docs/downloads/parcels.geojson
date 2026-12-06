@@ -1,0 +1,2385 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": 1,
+        "code": "P1",
+        "name": "1 No'lu Parsel",
+        "raw_kmz_name": "1 PARSEL",
+        "category": "Üretim Parseli",
+        "is_crop": true,
+        "area_da": 38.95,
+        "centroid_lon": 27.214075,
+        "centroid_lat": 41.702825,
+        "area_info": {
+          "alan_buyuklugu_kayit": "39 da (2026 üretim kaydı: 35 da)",
+          "guncel_durum_kisa": "Yulaf sonrası ikinci ürün ayçiçeği hasadı tamamlandı / merkez üretim parseli"
+        },
+        "crop_history": {
+          "2024": {
+            "yil": "2024",
+            "urunler": "Arpa; Silajlık mısır",
+            "cesitler": "Sultan; KOLOSSEUS",
+            "alan_kaydi": "35 da",
+            "ekim_dikim": "Arpa / Sultan / 09.11.2024; Silajlık mısır / KOLOSSEUS / 02.07.2024",
+            "gubreleme": "Arpa: 20.20.0 20 kg/da",
+            "ilaclama": "Arpa: Defi 500 mL/da (16.11.2023); Azimut 75 mL/da (29.02.2024); Azimut 500 mL/da (02.05.2024)",
+            "sulama": "—",
+            "hasat_verim": "Arpa: 10.06.2024 (500 kg/da verim); Silajlık mısır: 25.10.2024 (5.000 kg/da verim)",
+            "genel_not": "—"
+          },
+          "2025": {
+            "yil": "2025",
+            "urunler": "Yulaf; Mısır",
+            "cesitler": "Sebat; Şahin-Kaleseus ort",
+            "alan_kaydi": "39 da; 34 da; 31 da",
+            "ekim_dikim": "03.06.2025 / Mısır / Çeşit: Şahin-Kaleseus ort",
+            "gubreleme": "14.02.2025 / Yulaf (Sebat) / Üre 15 kg/da; 26.03.2025 / Yulaf / Üre 10 kg/da; 25.06.2025 / Mısır / Üre 25 kg/da (ekimle beraber); 30.06.2025 / Mısır / Üre 20 kg/da",
+            "ilaclama": "10.03.2025 / Yulaf / Java Herbisit 70 mL/da; 28.06.2025 / Mısır / Flomax (yab. ot) üstten",
+            "sulama": "—",
+            "hasat_verim": "28.05.2025 / Yulaf / Silaj (152,6 ton ürün); 24.09.2025 / Mısır / Silaj",
+            "genel_not": "02.06.2025: Yulaf biçimi sonrası mısır ekimi için toprak hazırlığı yapıldı."
+          },
+          "2026": {
+            "yil": "2026",
+            "urunler": "Yulaf; Ayçiçeği",
+            "cesitler": "Kahraman; Sebat; TR 2242 CL, SUN 2259 CL",
+            "alan_kaydi": "39 da; 34 da",
+            "ekim_dikim": "17.11.2025 / Yulaf (Kahraman); 03.06.2026 / Ayçiçeği (TR 2242 CL, SUN 2259 CL)",
+            "gubreleme": "21.01.2026 / Yulaf / Üre 15 kg/da; 03.06.2026 / Ayçiçeği / 15-15-15 kompoze 20 kg/da; 14.07.2026 / Ayçiçeği / Üre 10 kg/da",
+            "ilaclama": "Mart 2026 / Yulaf / Geniş yapraklı yabancı ot mücadelesi; 20.04.2026 / Yulaf / Pas hastalığı ilaçlaması; 03.06.2026 / Ayçiçeği / Çıkış öncesi yabancı ot ilacı; 07.07.2026 / Ayçiçeği / Intervix Plus 200 mL/da + Helga Super 100 mL/da",
+            "sulama": "—",
+            "hasat_verim": "30–31.05.2026 / Yulaf / Hasat gerçekleştirildi; 21.10.2026 / Ayçiçeği / İkinci ürün hasadı gerçekleştirildi.",
+            "genel_not": "Yulaf hasadı sonrasında alan ayçiçeği ekimi için hazırlandı."
+          }
+        },
+        "soil_summary": {
+          "analiz_yili": "2026",
+          "numune_sayisi": 1,
+          "pH": 7.67,
+          "pH_yorum": "Hafif Alkali",
+          "EC_dS_m": 0.41,
+          "EC_yorum": "Tuzsuz",
+          "kirec_yuzde": 6.18,
+          "kirec_yorum": "",
+          "OM_yuzde": 1.86,
+          "OM_yorum": "Az",
+          "P2O5": 3.61,
+          "P_yorum": "Az",
+          "K2O": 78.62,
+          "K_yorum": "Yeterli",
+          "ozet": "pH 7.67 (Hafif Alkali); EC 0.41 dS/m (Tuzsuz); OM 1.86% (Az); P2O5 3.61 kg/da (Az); K2O 78.62 kg/da (Yeterli)"
+        },
+        "events": [
+          {
+            "date": "2024-06-10",
+            "year": 2024,
+            "doy": 162,
+            "type": "Hasat",
+            "label": "Hasat (Arpa)"
+          },
+          {
+            "date": "2024-07-02",
+            "year": 2024,
+            "doy": 184,
+            "type": "Ekim",
+            "label": "Ekim (Silajlık mısır)"
+          },
+          {
+            "date": "2024-10-25",
+            "year": 2024,
+            "doy": 299,
+            "type": "Hasat",
+            "label": "Hasat (Silajlık mısır)"
+          },
+          {
+            "date": "2024-11-09",
+            "year": 2024,
+            "doy": 314,
+            "type": "Ekim",
+            "label": "Ekim (Arpa)"
+          },
+          {
+            "date": "2025-02-14",
+            "year": 2025,
+            "doy": 45,
+            "type": "Gübreleme",
+            "label": "Gübreleme (Yulaf)"
+          },
+          {
+            "date": "2025-03-10",
+            "year": 2025,
+            "doy": 69,
+            "type": "İlaçlama",
+            "label": "İlaçlama (Yulaf)"
+          },
+          {
+            "date": "2025-05-28",
+            "year": 2025,
+            "doy": 148,
+            "type": "Hasat",
+            "label": "Hasat (Yulaf)"
+          },
+          {
+            "date": "2025-06-03",
+            "year": 2025,
+            "doy": 154,
+            "type": "Ekim",
+            "label": "Ekim (Mısır)"
+          },
+          {
+            "date": "2025-06-28",
+            "year": 2025,
+            "doy": 179,
+            "type": "İlaçlama",
+            "label": "İlaçlama (Mısır)"
+          },
+          {
+            "date": "2025-06-30",
+            "year": 2025,
+            "doy": 181,
+            "type": "Gübreleme",
+            "label": "Gübreleme (Mısır)"
+          },
+          {
+            "date": "2025-09-24",
+            "year": 2025,
+            "doy": 267,
+            "type": "Hasat",
+            "label": "Hasat (Mısır)"
+          },
+          {
+            "date": "2025-11-17",
+            "year": 2025,
+            "doy": 321,
+            "type": "Ekim",
+            "label": "Ekim (Yulaf)"
+          },
+          {
+            "date": "2026-01-21",
+            "year": 2026,
+            "doy": 21,
+            "type": "Gübreleme",
+            "label": "Gübreleme (Yulaf)"
+          },
+          {
+            "date": "2026-03-10",
+            "year": 2026,
+            "doy": 69,
+            "type": "İlaçlama",
+            "label": "İlaçlama (Yulaf)"
+          },
+          {
+            "date": "2026-04-20",
+            "year": 2026,
+            "doy": 110,
+            "type": "İlaçlama",
+            "label": "İlaçlama (Yulaf)"
+          },
+          {
+            "date": "2026-05-30",
+            "year": 2026,
+            "doy": 150,
+            "type": "Hasat",
+            "label": "Hasat (Yulaf)"
+          },
+          {
+            "date": "2026-06-03",
+            "year": 2026,
+            "doy": 154,
+            "type": "Ekim",
+            "label": "Ekim (Ayçiçeği)"
+          },
+          {
+            "date": "2026-07-07",
+            "year": 2026,
+            "doy": 188,
+            "type": "İlaçlama",
+            "label": "İlaçlama (Ayçiçeği)"
+          },
+          {
+            "date": "2026-07-14",
+            "year": 2026,
+            "doy": 195,
+            "type": "Gübreleme",
+            "label": "Gübreleme (Ayçiçeği)"
+          },
+          {
+            "date": "2026-10-21",
+            "year": 2026,
+            "doy": 294,
+            "type": "Hasat",
+            "label": "Hasat (Ayçiçeği)"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              27.21278807233049,
+              41.70190846080293
+            ],
+            [
+              27.21424629027592,
+              41.70160349894818
+            ],
+            [
+              27.21436081122083,
+              41.7016098584806
+            ],
+            [
+              27.2145468213546,
+              41.70163713918765
+            ],
+            [
+              27.2146826607718,
+              41.70168790632496
+            ],
+            [
+              27.2149384248122,
+              41.70196662918236
+            ],
+            [
+              27.21503069367272,
+              41.70213924917518
+            ],
+            [
+              27.21503411742426,
+              41.70222320118596
+            ],
+            [
+              27.21485112368168,
+              41.70246394420024
+            ],
+            [
+              27.21485376403941,
+              41.70254529824059
+            ],
+            [
+              27.21506893361267,
+              41.70328909958386
+            ],
+            [
+              27.21507667692724,
+              41.70346475228148
+            ],
+            [
+              27.21504502598833,
+              41.70367829683629
+            ],
+            [
+              27.21507405159697,
+              41.70391271419343
+            ],
+            [
+              27.21370920540414,
+              41.70422777924884
+            ],
+            [
+              27.21278807233049,
+              41.70190846080293
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": 2,
+        "code": "P2",
+        "name": "2 No'lu Parsel",
+        "raw_kmz_name": "2 PARSEL",
+        "category": "Üretim Parseli",
+        "is_crop": true,
+        "area_da": 30.53,
+        "centroid_lon": 27.21243,
+        "centroid_lat": 41.703095,
+        "area_info": {
+          "alan_buyuklugu_kayit": "30 da (2026 üretim kaydı: 27 da)",
+          "guncel_durum_kisa": "Yulaf sonrası ikinci ürün ayçiçeği hasadı tamamlandı; küçük araştırma alanı not olarak geçebilir"
+        },
+        "crop_history": {
+          "2024": {
+            "yil": "2024",
+            "urunler": "Buğday; Silajlık mısır",
+            "cesitler": "Rumeli; KOLOSSEUS",
+            "alan_kaydi": "30 da",
+            "ekim_dikim": "Buğday / Rumeli / 08.11.2023; Silajlık mısır / KOLOSSEUS / 02.07.2024",
+            "gubreleme": "Buğday: 20.20.0 20 kg/da; Silajlık mısır: 25.10.2024",
+            "ilaclama": "Buğday: Defi 500 mL/da (16.11.2023)",
+            "sulama": "—",
+            "hasat_verim": "Silajlık mısır: 25.10.2024 (5.000 kg/da verim)",
+            "genel_not": "—"
+          },
+          "2025": {
+            "yil": "2025",
+            "urunler": "Yulaf; Mısır",
+            "cesitler": "—",
+            "alan_kaydi": "30 da",
+            "ekim_dikim": "03.06.2025 / Mısır",
+            "gubreleme": "14.02.2025 / Yulaf / Üre 15 kg/da; 25.06.2025 / Mısır / Üre 25 kg/da (ekimle beraber); 30.06.2025 / Mısır / Üre 20 kg/da",
+            "ilaclama": "10.03.2025 / Yulaf / Java Herbisit 70 mL/da; 28.06.2025 / Mısır / Flomax (yab. ot) üstten",
+            "sulama": "—",
+            "hasat_verim": "28.05.2025 / Yulaf / Silaj (116,7 ton ürün); 24.09.2025 / Mısır / Dane",
+            "genel_not": "02.06.2025: Yulaf biçimi sonrası mısır ekimi için işleme yapıldı."
+          },
+          "2026": {
+            "yil": "2026",
+            "urunler": "Yulaf; Ayçiçeği",
+            "cesitler": "Kahraman; TR 2242 CL, SUN 2259 CL",
+            "alan_kaydi": "30 da; 26 da",
+            "ekim_dikim": "17.11.2025 / Yulaf (Kahraman); 03.06.2026 / Ayçiçeği (TR 2242 CL, SUN 2259 CL)",
+            "gubreleme": "21.01.2026 / Yulaf / Üre 15 kg/da; 03.06.2026 / Ayçiçeği / 15-15-15 kompoze 20 kg/da; 14.07.2026 / Ayçiçeği / Üre 10 kg/da",
+            "ilaclama": "Mart 2026 / Yulaf / Geniş yapraklı yabancı ot mücadelesi; 20.04.2026 / Yulaf / Pas hastalığı ilaçlaması; 03.06.2026 / Ayçiçeği / Çıkış öncesi yabancı ot ilacı; 07.07.2026 / Ayçiçeği / Intervix Plus 200 mL/da + Helga Super 100 mL/da",
+            "sulama": "—",
+            "hasat_verim": "30–31.05.2026 / Yulaf / Hasat gerçekleştirildi; 21.10.2026 / Ayçiçeği / İkinci ürün hasadı gerçekleştirildi.",
+            "genel_not": "Yulaf hasadı sonrasında alan ayçiçeği ekimi için hazırlandı."
+          }
+        },
+        "soil_summary": {
+          "analiz_yili": "2026",
+          "numune_sayisi": 1,
+          "pH": 7.92,
+          "pH_yorum": "Hafif Alkali",
+          "EC_dS_m": 0.43,
+          "EC_yorum": "Tuzsuz",
+          "kirec_yuzde": 7.63,
+          "kirec_yorum": "",
+          "OM_yuzde": 2.3,
+          "OM_yorum": "Orta",
+          "P2O5": 3.7,
+          "P_yorum": "Az",
+          "K2O": 74.78,
+          "K_yorum": "Yeterli",
+          "ozet": "pH 7.92 (Hafif Alkali); EC 0.43 dS/m (Tuzsuz); OM 2.30% (Orta); P2O5 3.70 kg/da (Az); K2O 74.78 kg/da (Yeterli)"
+        },
+        "events": [
+          {
+            "date": "2024-07-02",
+            "year": 2024,
+            "doy": 184,
+            "type": "Ekim",
+            "label": "Ekim (Silajlık mısır)"
+          },
+          {
+            "date": "2024-10-25",
+            "year": 2024,
+            "doy": 299,
+            "type": "Hasat",
+            "label": "Hasat (Silajlık mısır)"
+          },
+          {
+            "date": "2025-02-14",
+            "year": 2025,
+            "doy": 45,
+            "type": "Gübreleme",
+            "label": "Gübreleme (Yulaf)"
+          },
+          {
+            "date": "2025-03-10",
+            "year": 2025,
+            "doy": 69,
+            "type": "İlaçlama",
+            "label": "İlaçlama (Yulaf)"
+          },
+          {
+            "date": "2025-05-28",
+            "year": 2025,
+            "doy": 148,
+            "type": "Hasat",
+            "label": "Hasat (Yulaf)"
+          },
+          {
+            "date": "2025-06-03",
+            "year": 2025,
+            "doy": 154,
+            "type": "Ekim",
+            "label": "Ekim (Mısır)"
+          },
+          {
+            "date": "2025-06-28",
+            "year": 2025,
+            "doy": 179,
+            "type": "İlaçlama",
+            "label": "İlaçlama (Mısır)"
+          },
+          {
+            "date": "2025-06-30",
+            "year": 2025,
+            "doy": 181,
+            "type": "Gübreleme",
+            "label": "Gübreleme (Mısır)"
+          },
+          {
+            "date": "2025-09-24",
+            "year": 2025,
+            "doy": 267,
+            "type": "Hasat",
+            "label": "Hasat (Mısır)"
+          },
+          {
+            "date": "2025-11-17",
+            "year": 2025,
+            "doy": 321,
+            "type": "Ekim",
+            "label": "Ekim (Yulaf)"
+          },
+          {
+            "date": "2026-01-21",
+            "year": 2026,
+            "doy": 21,
+            "type": "Gübreleme",
+            "label": "Gübreleme (Yulaf)"
+          },
+          {
+            "date": "2026-03-10",
+            "year": 2026,
+            "doy": 69,
+            "type": "İlaçlama",
+            "label": "İlaçlama (Yulaf)"
+          },
+          {
+            "date": "2026-04-20",
+            "year": 2026,
+            "doy": 110,
+            "type": "İlaçlama",
+            "label": "İlaçlama (Yulaf)"
+          },
+          {
+            "date": "2026-05-30",
+            "year": 2026,
+            "doy": 150,
+            "type": "Hasat",
+            "label": "Hasat (Yulaf)"
+          },
+          {
+            "date": "2026-06-03",
+            "year": 2026,
+            "doy": 154,
+            "type": "Ekim",
+            "label": "Ekim (Ayçiçeği)"
+          },
+          {
+            "date": "2026-07-07",
+            "year": 2026,
+            "doy": 188,
+            "type": "İlaçlama",
+            "label": "İlaçlama (Ayçiçeği)"
+          },
+          {
+            "date": "2026-07-14",
+            "year": 2026,
+            "doy": 195,
+            "type": "Gübreleme",
+            "label": "Gübreleme (Ayçiçeği)"
+          },
+          {
+            "date": "2026-10-21",
+            "year": 2026,
+            "doy": 294,
+            "type": "Hasat",
+            "label": "Hasat (Ayçiçeği)"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              27.21367191155288,
+              41.70423678926611
+            ],
+            [
+              27.21304713450691,
+              41.704383993627
+            ],
+            [
+              27.21255813827787,
+              41.70403342837938
+            ],
+            [
+              27.21220685632548,
+              41.70375747929226
+            ],
+            [
+              27.21130748972249,
+              41.70298168080358
+            ],
+            [
+              27.21124215098937,
+              41.70286580501698
+            ],
+            [
+              27.21121885893344,
+              41.70275089494746
+            ],
+            [
+              27.21121410683145,
+              41.70268450860431
+            ],
+            [
+              27.2111574061328,
+              41.70258411638376
+            ],
+            [
+              27.21111191859968,
+              41.70245782477659
+            ],
+            [
+              27.2111155035597,
+              41.702368276402
+            ],
+            [
+              27.21118569141241,
+              41.70230870097475
+            ],
+            [
+              27.21141109670608,
+              41.70225737472052
+            ],
+            [
+              27.21169165104197,
+              41.70218498725556
+            ],
+            [
+              27.21194108273007,
+              41.70213050510811
+            ],
+            [
+              27.21224855947436,
+              41.70207120750717
+            ],
+            [
+              27.21272277319037,
+              41.70194181451713
+            ],
+            [
+              27.21367191155288,
+              41.70423678926611
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": 3,
+        "code": "P3",
+        "name": "3 No'lu Parsel",
+        "raw_kmz_name": "3 PARSEL",
+        "category": "Üretim Parseli",
+        "is_crop": true,
+        "area_da": 25.36,
+        "centroid_lon": 27.213036,
+        "centroid_lat": 41.70077,
+        "area_info": {
+          "alan_buyuklugu_kayit": "25 da",
+          "guncel_durum_kisa": "Yulaf sonrası ikinci ürün ayçiçeği hasadı tamamlandı"
+        },
+        "crop_history": {
+          "2024": {
+            "yil": "2024",
+            "urunler": "Ayçiçeği",
+            "cesitler": "22-59CL",
+            "alan_kaydi": "20 da",
+            "ekim_dikim": "Ayçiçeği / 22-59CL / 03.04.2024",
+            "gubreleme": "—",
+            "ilaclama": "Ayçiçeği: Intervix Pro (06.05.2024)",
+            "sulama": "—",
+            "hasat_verim": "255 kg/da verim",
+            "genel_not": "—"
+          },
+          "2025": {
+            "yil": "2025",
+            "urunler": "Yulaf; Mısır",
+            "cesitler": "—",
+            "alan_kaydi": "20 da",
+            "ekim_dikim": "03.06.2025 / Mısır",
+            "gubreleme": "14.02.2025 / Yulaf / Üre 15 kg/da; 25.06.2025 / Mısır / Üre 25 kg/da (ekimle beraber); 30.06.2025 / Mısır / Üre 20 kg/da",
+            "ilaclama": "10.03.2025 / Yulaf / Java Herbisit 70 mL/da; 28.06.2025 / Mısır / Flomax (yab. ot) üstten",
+            "sulama": "—",
+            "hasat_verim": "28.05.2025 / Yulaf / Silaj (103,2 ton ürün); 24.09.2025 / Mısır / Silaj",
+            "genel_not": "02.06.2025: Yulaf biçimi sonrası mısır ekimi için işleme yapıldı."
+          },
+          "2026": {
+            "yil": "2026",
+            "urunler": "Yulaf; Ayçiçeği",
+            "cesitler": "Kahraman; Pioneer 130",
+            "alan_kaydi": "25 da; 23 da",
+            "ekim_dikim": "02.11.2025 / Yulaf (Kahraman); 03.06.2026 / Ayçiçeği (Pioneer 130)",
+            "gubreleme": "21.01.2026 / Yulaf / Üre 15 kg/da; 03.06.2026 / Ayçiçeği / 15-15-15 kompoze 20 kg/da; 14.07.2026 / Ayçiçeği / Üre 10 kg/da",
+            "ilaclama": "Mart 2026 / Yulaf / Geniş yapraklı yabancı ot mücadelesi; 20.04.2026 / Yulaf / Pas hastalığı ilaçlaması; 03.06.2026 / Ayçiçeği / Çıkış öncesi yabancı ot ilacı; 07.07.2026 / Ayçiçeği / Intervix Plus 200 mL/da + Helga Super 100 mL/da",
+            "sulama": "—",
+            "hasat_verim": "30–31.05.2026 / Yulaf / Hasat gerçekleştirildi; 21.10.2026 / Ayçiçeği / İkinci ürün hasadı gerçekleştirildi.",
+            "genel_not": "P3 ve P6 parsellerinden elde edilen 2026 toplam yulaf ürünü 57 tondur; parsel bazında dağılım kesinleşmemiştir."
+          }
+        },
+        "soil_summary": {
+          "analiz_yili": "2024",
+          "numune_sayisi": 2,
+          "pH": 7.85,
+          "pH_yorum": "Hafif Alkali",
+          "EC_dS_m": 0.34,
+          "EC_yorum": "Tuzsuz",
+          "kirec_yuzde": 8.97,
+          "kirec_yorum": "Orta Kireçli",
+          "OM_yuzde": 1.52,
+          "OM_yorum": "Az",
+          "P2O5": 6.84,
+          "P_yorum": "Az; Yeterli",
+          "K2O": 137.2,
+          "K_yorum": "Yeterli",
+          "ozet": "pH 7.85 (Hafif Alkali); EC 0.34 dS/m (Tuzsuz); OM 1.52% (Az); P2O5 6.84 kg/da (Az; Yeterli); K2O 137.20 kg/da (Yeterli)"
+        },
+        "events": [
+          {
+            "date": "2024-04-03",
+            "year": 2024,
+            "doy": 94,
+            "type": "Ekim",
+            "label": "Ekim (Ayçiçeği)"
+          },
+          {
+            "date": "2024-05-06",
+            "year": 2024,
+            "doy": 127,
+            "type": "İlaçlama",
+            "label": "İlaçlama (Ayçiçeği)"
+          },
+          {
+            "date": "2025-02-14",
+            "year": 2025,
+            "doy": 45,
+            "type": "Gübreleme",
+            "label": "Gübreleme (Yulaf)"
+          },
+          {
+            "date": "2025-03-10",
+            "year": 2025,
+            "doy": 69,
+            "type": "İlaçlama",
+            "label": "İlaçlama (Yulaf)"
+          },
+          {
+            "date": "2025-05-28",
+            "year": 2025,
+            "doy": 148,
+            "type": "Hasat",
+            "label": "Hasat (Yulaf)"
+          },
+          {
+            "date": "2025-06-03",
+            "year": 2025,
+            "doy": 154,
+            "type": "Ekim",
+            "label": "Ekim (Mısır)"
+          },
+          {
+            "date": "2025-06-28",
+            "year": 2025,
+            "doy": 179,
+            "type": "İlaçlama",
+            "label": "İlaçlama (Mısır)"
+          },
+          {
+            "date": "2025-06-30",
+            "year": 2025,
+            "doy": 181,
+            "type": "Gübreleme",
+            "label": "Gübreleme (Mısır)"
+          },
+          {
+            "date": "2025-09-24",
+            "year": 2025,
+            "doy": 267,
+            "type": "Hasat",
+            "label": "Hasat (Mısır)"
+          },
+          {
+            "date": "2025-11-02",
+            "year": 2025,
+            "doy": 306,
+            "type": "Ekim",
+            "label": "Ekim (Yulaf)"
+          },
+          {
+            "date": "2026-01-21",
+            "year": 2026,
+            "doy": 21,
+            "type": "Gübreleme",
+            "label": "Gübreleme (Yulaf)"
+          },
+          {
+            "date": "2026-03-10",
+            "year": 2026,
+            "doy": 69,
+            "type": "İlaçlama",
+            "label": "İlaçlama (Yulaf)"
+          },
+          {
+            "date": "2026-04-20",
+            "year": 2026,
+            "doy": 110,
+            "type": "İlaçlama",
+            "label": "İlaçlama (Yulaf)"
+          },
+          {
+            "date": "2026-05-30",
+            "year": 2026,
+            "doy": 150,
+            "type": "Hasat",
+            "label": "Hasat (Yulaf)"
+          },
+          {
+            "date": "2026-06-03",
+            "year": 2026,
+            "doy": 154,
+            "type": "Ekim",
+            "label": "Ekim (Ayçiçeği)"
+          },
+          {
+            "date": "2026-07-07",
+            "year": 2026,
+            "doy": 188,
+            "type": "İlaçlama",
+            "label": "İlaçlama (Ayçiçeği)"
+          },
+          {
+            "date": "2026-07-14",
+            "year": 2026,
+            "doy": 195,
+            "type": "Gübreleme",
+            "label": "Gübreleme (Ayçiçeği)"
+          },
+          {
+            "date": "2026-10-21",
+            "year": 2026,
+            "doy": 294,
+            "type": "Hasat",
+            "label": "Hasat (Ayçiçeği)"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              27.21199230006956,
+              41.69994208287082
+            ],
+            [
+              27.21299666214009,
+              41.69963041752546
+            ],
+            [
+              27.21305738837377,
+              41.69975258915257
+            ],
+            [
+              27.21316241544176,
+              41.69987555655512
+            ],
+            [
+              27.21342729931121,
+              41.70007994890725
+            ],
+            [
+              27.21352674607218,
+              41.70022266957688
+            ],
+            [
+              27.21357539882706,
+              41.70031942864226
+            ],
+            [
+              27.21366708723469,
+              41.7004385462668
+            ],
+            [
+              27.21378532161028,
+              41.70065673828254
+            ],
+            [
+              27.21386267373215,
+              41.70092374465406
+            ],
+            [
+              27.21387094798722,
+              41.70113932744614
+            ],
+            [
+              27.21390537541776,
+              41.70127493367162
+            ],
+            [
+              27.21396100838451,
+              41.70134736894715
+            ],
+            [
+              27.21408233820966,
+              41.7014361608803
+            ],
+            [
+              27.21419846371915,
+              41.70144569254795
+            ],
+            [
+              27.21430264208972,
+              41.70151457296289
+            ],
+            [
+              27.21276917861298,
+              41.70186129599028
+            ],
+            [
+              27.21199230006956,
+              41.69994208287082
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": 4,
+        "code": "P4",
+        "name": "4 No'lu Parsel",
+        "raw_kmz_name": "4 PARSEL",
+        "category": "Üretim Parseli",
+        "is_crop": true,
+        "area_da": 22.12,
+        "centroid_lon": 27.211774,
+        "centroid_lat": 41.701168,
+        "area_info": {
+          "alan_buyuklugu_kayit": "22 da",
+          "guncel_durum_kisa": "Ayçiçeği hasadı sonrası 13.11.2026’da Rumeli çeşidi buğday ekildi; parsel içinde yapay mera bulunuyor"
+        },
+        "crop_history": {
+          "2024": {
+            "yil": "2024",
+            "urunler": "Ayçiçeği",
+            "cesitler": "LG50559 CLP",
+            "alan_kaydi": "21 da",
+            "ekim_dikim": "Ayçiçeği / LG50559 CLP / 04.04.2024",
+            "gubreleme": "Ayçiçeği: 20 kg/da üre (15.05.2024)",
+            "ilaclama": "Ayçiçeği: Granstar (06.05.2024)",
+            "sulama": "—",
+            "hasat_verim": "Ayçiçeği: 01.07.2024 hasat",
+            "genel_not": "—"
+          },
+          "2025": {
+            "yil": "2025",
+            "urunler": "Yulaf; Ayçiçek; Yapay Mera",
+            "cesitler": "3054 LG Limagri",
+            "alan_kaydi": "21 da; 2 da",
+            "ekim_dikim": "26.03.2025 / Ayçiçek (3054 LG Limagri)",
+            "gubreleme": "14.02.2025 / Yulaf / Üre 15 kg/da",
+            "ilaclama": "10.03.2025 / Yulaf / Java Herbisit 70 mL/da",
+            "sulama": "—",
+            "hasat_verim": "28.05.2025 / Yulaf / Silaj; 26.08.2025 / Ayçiçek",
+            "genel_not": "Alanın bir kısmı yapay mera olarak kullanılmaktadır."
+          },
+          "2026": {
+            "yil": "2026",
+            "urunler": "Ayçiçeği; Yapay Mera; Buğday",
+            "cesitler": "Pioneer 130; Rumeli",
+            "alan_kaydi": "22 da; 10 da",
+            "ekim_dikim": "15–17.04.2026 / Ayçiçeği (Pioneer 130); 13.11.2026 / Buğday (Rumeli)",
+            "gubreleme": "10.04.2026 / Ayçiçeği / 15-15-15-Zn 20 kg/da",
+            "ilaclama": "23.03.2026 / Ayçiçeği / Intervix Plus 200 mL/da; 10.04.2026 / Ayçiçeği / Beststok 20 mL/da",
+            "sulama": "—",
+            "hasat_verim": "Eylül 2026 / 1. ürün ayçiçeği hasadı gerçekleştirildi; 20.05.2026 / Yapay Mera / 130 balya (~2,6 ton)",
+            "genel_not": "Alanın bir kısmı yapay meradır (130 balya × ~20 kg = ~2,6 ton)."
+          }
+        },
+        "soil_summary": {
+          "analiz_yili": "2026",
+          "numune_sayisi": 1,
+          "pH": 7.8,
+          "pH_yorum": "Hafif Alkali",
+          "EC_dS_m": 0.47,
+          "EC_yorum": "Tuzsuz",
+          "kirec_yuzde": 12.9,
+          "kirec_yorum": "Orta Kireçli",
+          "OM_yuzde": 2.2,
+          "OM_yorum": "Orta",
+          "P2O5": 3.5,
+          "P_yorum": "Az",
+          "K2O": 64.4,
+          "K_yorum": "Yeterli",
+          "ozet": "pH 7.80 (Hafif Alkali); EC 0.47 dS/m (Tuzsuz); OM 2.20% (Orta); P2O5 3.50 kg/da (Az); K2O 64.40 kg/da (Yeterli)"
+        },
+        "events": [
+          {
+            "date": "2024-04-04",
+            "year": 2024,
+            "doy": 95,
+            "type": "Ekim",
+            "label": "Ekim (Ayçiçeği)"
+          },
+          {
+            "date": "2024-05-06",
+            "year": 2024,
+            "doy": 127,
+            "type": "İlaçlama",
+            "label": "İlaçlama (Ayçiçeği)"
+          },
+          {
+            "date": "2024-05-15",
+            "year": 2024,
+            "doy": 136,
+            "type": "Gübreleme",
+            "label": "Gübreleme (Ayçiçeği)"
+          },
+          {
+            "date": "2025-02-14",
+            "year": 2025,
+            "doy": 45,
+            "type": "Gübreleme",
+            "label": "Gübreleme (Yulaf)"
+          },
+          {
+            "date": "2025-03-10",
+            "year": 2025,
+            "doy": 69,
+            "type": "İlaçlama",
+            "label": "İlaçlama (Yulaf)"
+          },
+          {
+            "date": "2025-03-26",
+            "year": 2025,
+            "doy": 85,
+            "type": "Ekim",
+            "label": "Ekim (Ayçiçeği)"
+          },
+          {
+            "date": "2025-05-28",
+            "year": 2025,
+            "doy": 148,
+            "type": "Hasat",
+            "label": "Hasat (Yulaf)"
+          },
+          {
+            "date": "2025-08-26",
+            "year": 2025,
+            "doy": 238,
+            "type": "Hasat",
+            "label": "Hasat (Ayçiçeği)"
+          },
+          {
+            "date": "2026-03-23",
+            "year": 2026,
+            "doy": 82,
+            "type": "İlaçlama",
+            "label": "İlaçlama (Ayçiçeği)"
+          },
+          {
+            "date": "2026-04-10",
+            "year": 2026,
+            "doy": 100,
+            "type": "Gübreleme",
+            "label": "Gübreleme (Ayçiçeği)"
+          },
+          {
+            "date": "2026-04-15",
+            "year": 2026,
+            "doy": 105,
+            "type": "Ekim",
+            "label": "Ekim (Ayçiçeği)"
+          },
+          {
+            "date": "2026-09-15",
+            "year": 2026,
+            "doy": 258,
+            "type": "Hasat",
+            "label": "Hasat (Ayçiçeği)"
+          },
+          {
+            "date": "2026-11-13",
+            "year": 2026,
+            "doy": 317,
+            "type": "Ekim",
+            "label": "Ekim (Buğday)"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              27.21101760175626,
+              41.70226727483517
+            ],
+            [
+              27.21124322381014,
+              41.70162967540421
+            ],
+            [
+              27.21125556243324,
+              41.7014708451767
+            ],
+            [
+              27.21127992912956,
+              41.70100866880136
+            ],
+            [
+              27.21121431021214,
+              41.70079012993629
+            ],
+            [
+              27.21100679697989,
+              41.70031294402845
+            ],
+            [
+              27.21103372451249,
+              41.70024437391299
+            ],
+            [
+              27.21189187544105,
+              41.69996364544988
+            ],
+            [
+              27.21194834878791,
+              41.69999436490704
+            ],
+            [
+              27.21269576046196,
+              41.70180433759768
+            ],
+            [
+              27.21270026507003,
+              41.70187608530518
+            ],
+            [
+              27.21101760175626,
+              41.70226727483517
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": 5,
+        "code": "P5",
+        "name": "5 No'lu Parsel",
+        "raw_kmz_name": "5 PARSEL",
+        "category": "Üretim Parseli",
+        "is_crop": true,
+        "area_da": 32.79,
+        "centroid_lon": 27.209871,
+        "centroid_lat": 41.701495,
+        "area_info": {
+          "alan_buyuklugu_kayit": "32 da",
+          "guncel_durum_kisa": "Ayçiçeği, çeltik ve mısır alanları (1. ürün ayçiçeği Eylül 2026’da hasat edildi)"
+        },
+        "crop_history": {
+          "2024": {
+            "yil": "2024",
+            "urunler": "Mısır; Ayçiçeği",
+            "cesitler": "Şeker Mısır; Hira; 2G 23534; Şahin 4259; LG50501 CLP",
+            "alan_kaydi": "21 da",
+            "ekim_dikim": "Mısır (4 çeşit) / 02.07.2024; Ayçiçeği (LG50501 CLP) / 04.04.2024",
+            "gubreleme": "Mısır: 25 kg/da üre; Ayçiçeği: 25 kg/da üre (15.05.2024)",
+            "ilaclama": "Ayçiçeği: Intervix Pro 125 mL/da (06.05.2024)",
+            "sulama": "—",
+            "hasat_verim": "Ayçiçeği: 01.07.2024 hasat; Mısır: 25.10.2024 hasat (5.000–6.000 kg/da silaj)",
+            "genel_not": "—"
+          },
+          "2025": {
+            "yil": "2025",
+            "urunler": "Buğday; Mısır; Ayçiçek",
+            "cesitler": "Şahin-Kaleseus ort; TR2259CL; KVS Koleseus",
+            "alan_kaydi": "21 da; 10 da; 9 da (1,5 da süt başak); 3 da; 16,5 da",
+            "ekim_dikim": "06.05.2025 / Mısır; 06.05.2025 / Ayçiçek (TR2259CL, deneme parseli); 03.06.2025 / Mısır (KVS Koleseus)",
+            "gubreleme": "Üre 20 kg/da; 25.06.2025 / Mısır / Üre 25 kg/da (ekimle beraber); 30.06.2025 / Mısır / Üre 20 kg/da",
+            "ilaclama": "20.04.2025 / Buğday / Yukata Pas; 23.05.2025 / Buğday / Yukata Pas Süne; 16.06.2025 / Mısır / Bozkurt; 28.06.2025 / Mısır / Flomax üstten",
+            "sulama": "—",
+            "hasat_verim": "02.07.2025 / Buğday / Dane; 01.08.2025 / Mısır / Silaj; 26.08.2025 / Ayçiçek",
+            "genel_not": "05.03.2025 toprak işleme; 06.06.2025 ekim öncesi hazırlık; 16.06.2025 mısır ara çapa yapıldı."
+          },
+          "2026": {
+            "yil": "2026",
+            "urunler": "Ayçiçeği",
+            "cesitler": "Pioneer 130; TR 2242 CL, SUN 2259 CL",
+            "alan_kaydi": "32 da; 8 da; 7 da",
+            "ekim_dikim": "15–17.04.2026 / Ayçiçeği (Pioneer 130); 03.06.2026 / Ayçiçeği (TR 2242 CL, SUN 2259 CL)",
+            "gubreleme": "10.04.2026 / 15-15-15-Zn 20 kg/da; 03.06.2026 / 15-15-15 kompoze 20 kg/da; 14.07.2026 / Üre 10 kg/da",
+            "ilaclama": "23.03.2026 / Intervix Plus 200 mL/da; 10.04.2026 / Beststok 20 mL/da; 03.06.2026 / Çıkış öncesi ot ilacı; 07.07.2026 / Intervix Plus 200 mL/da + Helga Super 100 mL/da",
+            "sulama": "—",
+            "hasat_verim": "Eylül 2026 / 1. ürün ayçiçeği hasadı gerçekleştirildi.",
+            "genel_not": "Üstten ot ve bakım ilaçlaması uygulandı."
+          }
+        },
+        "soil_summary": {
+          "analiz_yili": "2026",
+          "numune_sayisi": 1,
+          "pH": 7.8,
+          "pH_yorum": "Hafif Alkali",
+          "EC_dS_m": 0.46,
+          "EC_yorum": "Tuzsuz",
+          "kirec_yuzde": 11.6,
+          "kirec_yorum": "Orta Kireçli",
+          "OM_yuzde": 1.4,
+          "OM_yorum": "Az",
+          "P2O5": 15.8,
+          "P_yorum": "Yeterli",
+          "K2O": 48.5,
+          "K_yorum": "Yeterli",
+          "ozet": "pH 7.80 (Hafif Alkali); EC 0.46 dS/m (Tuzsuz); OM 1.40% (Az); P2O5 15.80 kg/da (Yeterli); K2O 48.50 kg/da (Yeterli)"
+        },
+        "events": [
+          {
+            "date": "2024-04-04",
+            "year": 2024,
+            "doy": 95,
+            "type": "Ekim",
+            "label": "Ekim (Ayçiçeği)"
+          },
+          {
+            "date": "2024-05-06",
+            "year": 2024,
+            "doy": 127,
+            "type": "İlaçlama",
+            "label": "İlaçlama (Ayçiçeği)"
+          },
+          {
+            "date": "2024-05-15",
+            "year": 2024,
+            "doy": 136,
+            "type": "Gübreleme",
+            "label": "Gübreleme (Ayçiçeği)"
+          },
+          {
+            "date": "2024-07-02",
+            "year": 2024,
+            "doy": 184,
+            "type": "Ekim",
+            "label": "Ekim (Mısır)"
+          },
+          {
+            "date": "2024-10-25",
+            "year": 2024,
+            "doy": 299,
+            "type": "Hasat",
+            "label": "Hasat (Mısır)"
+          },
+          {
+            "date": "2025-06-03",
+            "year": 2025,
+            "doy": 154,
+            "type": "Ekim",
+            "label": "Ekim (Mısır)"
+          },
+          {
+            "date": "2025-06-28",
+            "year": 2025,
+            "doy": 179,
+            "type": "İlaçlama",
+            "label": "İlaçlama (Mısır)"
+          },
+          {
+            "date": "2025-06-30",
+            "year": 2025,
+            "doy": 181,
+            "type": "Gübreleme",
+            "label": "Gübreleme (Mısır)"
+          },
+          {
+            "date": "2025-07-02",
+            "year": 2025,
+            "doy": 183,
+            "type": "Hasat",
+            "label": "Hasat (Buğday)"
+          },
+          {
+            "date": "2025-08-26",
+            "year": 2025,
+            "doy": 238,
+            "type": "Hasat",
+            "label": "Hasat (Ayçiçeği)"
+          },
+          {
+            "date": "2026-03-23",
+            "year": 2026,
+            "doy": 82,
+            "type": "İlaçlama",
+            "label": "İlaçlama (Ayçiçeği)"
+          },
+          {
+            "date": "2026-04-10",
+            "year": 2026,
+            "doy": 100,
+            "type": "Gübreleme",
+            "label": "Gübreleme (Ayçiçeği)"
+          },
+          {
+            "date": "2026-04-15",
+            "year": 2026,
+            "doy": 105,
+            "type": "Ekim",
+            "label": "Ekim (Ayçiçeği)"
+          },
+          {
+            "date": "2026-06-03",
+            "year": 2026,
+            "doy": 154,
+            "type": "Ekim",
+            "label": "Ekim (Ayçiçeği)"
+          },
+          {
+            "date": "2026-07-07",
+            "year": 2026,
+            "doy": 188,
+            "type": "İlaçlama",
+            "label": "İlaçlama (Ayçiçeği)"
+          },
+          {
+            "date": "2026-07-14",
+            "year": 2026,
+            "doy": 195,
+            "type": "Gübreleme",
+            "label": "Gübreleme (Ayçiçeği)"
+          },
+          {
+            "date": "2026-09-15",
+            "year": 2026,
+            "doy": 258,
+            "type": "Hasat",
+            "label": "Hasat (Ayçiçeği)"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              27.21089523376718,
+              41.70076966892627
+            ],
+            [
+              27.2109912008011,
+              41.70101921669647
+            ],
+            [
+              27.21098332877543,
+              41.70147031841293
+            ],
+            [
+              27.21090168951705,
+              41.70157396984327
+            ],
+            [
+              27.21081736861423,
+              41.70184597029084
+            ],
+            [
+              27.21068332946456,
+              41.70210248533308
+            ],
+            [
+              27.21055643605833,
+              41.7023057950395
+            ],
+            [
+              27.20986381946621,
+              41.70247692726456
+            ],
+            [
+              27.20929760221005,
+              41.70260803611261
+            ],
+            [
+              27.20849960861658,
+              41.70101094916512
+            ],
+            [
+              27.21070181595747,
+              41.70045047315968
+            ],
+            [
+              27.21089523376718,
+              41.70076966892627
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": 6,
+        "code": "P6",
+        "name": "6 No'lu Parsel",
+        "raw_kmz_name": "6 PARSEL",
+        "category": "Üretim Parseli",
+        "is_crop": true,
+        "area_da": 26.24,
+        "centroid_lon": 27.211944,
+        "centroid_lat": 41.698478,
+        "area_info": {
+          "alan_buyuklugu_kayit": "26 da",
+          "guncel_durum_kisa": "Yulaf sonrası ikinci ürün ayçiçeği hasadı tamamlandı"
+        },
+        "crop_history": {
+          "2024": {
+            "yil": "2024",
+            "urunler": "Ayçiçeği",
+            "cesitler": "22-59CL",
+            "alan_kaydi": "22,5 da",
+            "ekim_dikim": "Ayçiçeği / 22-59CL / 03.04.2024",
+            "gubreleme": "—",
+            "ilaclama": "Ayçiçeği: Intervix Pro (06.05.2024)",
+            "sulama": "—",
+            "hasat_verim": "29.08.2024 hasat",
+            "genel_not": "—"
+          },
+          "2025": {
+            "yil": "2025",
+            "urunler": "Yulaf",
+            "cesitler": "—",
+            "alan_kaydi": "22,5 da; 10 da",
+            "ekim_dikim": "—",
+            "gubreleme": "14.02.2025 / Yulaf / Üre 15 kg/da",
+            "ilaclama": "10.03.2025 / Yulaf / Java Herbisit 70 mL/da",
+            "sulama": "—",
+            "hasat_verim": "28.05.2025 / Yulaf / Silaj (107,7 ton ürün)",
+            "genel_not": "—"
+          },
+          "2026": {
+            "yil": "2026",
+            "urunler": "Yulaf; Ayçiçeği",
+            "cesitler": "Kahraman; TR 2242 CL, SUN 2259 CL",
+            "alan_kaydi": "26 da; 24 da",
+            "ekim_dikim": "02.11.2025 / Yulaf (Kahraman); 03.06.2026 / Ayçiçeği (TR 2242 CL, SUN 2259 CL)",
+            "gubreleme": "21.01.2026 / Yulaf / Üre 15 kg/da; 03.06.2026 / Ayçiçeği / 15-15-15 kompoze 20 kg/da; 14.07.2026 / Ayçiçeği / Üre 10 kg/da",
+            "ilaclama": "Mart 2026 / Yulaf / Geniş yapraklı yabancı ot mücadelesi; 20.04.2026 / Yulaf / Pas hastalığı ilaçlaması; 03.06.2026 / Ayçiçeği / Çıkış öncesi yabancı ot ilacı; 07.07.2026 / Ayçiçeği / Intervix Plus 200 mL/da + Helga Super 100 mL/da",
+            "sulama": "—",
+            "hasat_verim": "30–31.05.2026 / Yulaf / Hasat gerçekleştirildi; 21.10.2026 / Ayçiçeği / İkinci ürün hasadı gerçekleştirildi.",
+            "genel_not": "Yulaf hasadı sonrasında alan ayçiçeği ekimi için hazırlandı. P3 ve P6 toplam yulaf üretimi 57 tondur."
+          }
+        },
+        "soil_summary": {
+          "analiz_yili": "2024",
+          "numune_sayisi": 2,
+          "pH": 7.9,
+          "pH_yorum": "Hafif Alkali",
+          "EC_dS_m": 0.32,
+          "EC_yorum": "Tuzsuz",
+          "kirec_yuzde": 11.03,
+          "kirec_yorum": "Orta Kireçli",
+          "OM_yuzde": 1.46,
+          "OM_yorum": "Az",
+          "P2O5": 10.11,
+          "P_yorum": "Yeterli",
+          "K2O": 106.31,
+          "K_yorum": "Yeterli",
+          "ozet": "pH 7.90 (Hafif Alkali); EC 0.32 dS/m (Tuzsuz); OM 1.46% (Az); P2O5 10.11 kg/da (Yeterli); K2O 106.31 kg/da (Yeterli)"
+        },
+        "events": [
+          {
+            "date": "2024-04-03",
+            "year": 2024,
+            "doy": 94,
+            "type": "Ekim",
+            "label": "Ekim (Ayçiçeği)"
+          },
+          {
+            "date": "2024-05-06",
+            "year": 2024,
+            "doy": 127,
+            "type": "İlaçlama",
+            "label": "İlaçlama (Ayçiçeği)"
+          },
+          {
+            "date": "2024-08-29",
+            "year": 2024,
+            "doy": 242,
+            "type": "Hasat",
+            "label": "Hasat (Ayçiçeği)"
+          },
+          {
+            "date": "2025-02-14",
+            "year": 2025,
+            "doy": 45,
+            "type": "Gübreleme",
+            "label": "Gübreleme (Yulaf)"
+          },
+          {
+            "date": "2025-03-10",
+            "year": 2025,
+            "doy": 69,
+            "type": "İlaçlama",
+            "label": "İlaçlama (Yulaf)"
+          },
+          {
+            "date": "2025-05-28",
+            "year": 2025,
+            "doy": 148,
+            "type": "Hasat",
+            "label": "Hasat (Yulaf)"
+          },
+          {
+            "date": "2025-11-02",
+            "year": 2025,
+            "doy": 306,
+            "type": "Ekim",
+            "label": "Ekim (Yulaf)"
+          },
+          {
+            "date": "2026-01-21",
+            "year": 2026,
+            "doy": 21,
+            "type": "Gübreleme",
+            "label": "Gübreleme (Yulaf)"
+          },
+          {
+            "date": "2026-03-10",
+            "year": 2026,
+            "doy": 69,
+            "type": "İlaçlama",
+            "label": "İlaçlama (Yulaf)"
+          },
+          {
+            "date": "2026-04-20",
+            "year": 2026,
+            "doy": 110,
+            "type": "İlaçlama",
+            "label": "İlaçlama (Yulaf)"
+          },
+          {
+            "date": "2026-05-30",
+            "year": 2026,
+            "doy": 150,
+            "type": "Hasat",
+            "label": "Hasat (Yulaf)"
+          },
+          {
+            "date": "2026-06-03",
+            "year": 2026,
+            "doy": 154,
+            "type": "Ekim",
+            "label": "Ekim (Ayçiçeği)"
+          },
+          {
+            "date": "2026-07-07",
+            "year": 2026,
+            "doy": 188,
+            "type": "İlaçlama",
+            "label": "İlaçlama (Ayçiçeği)"
+          },
+          {
+            "date": "2026-07-14",
+            "year": 2026,
+            "doy": 195,
+            "type": "Gübreleme",
+            "label": "Gübreleme (Ayçiçeği)"
+          },
+          {
+            "date": "2026-10-21",
+            "year": 2026,
+            "doy": 294,
+            "type": "Hasat",
+            "label": "Hasat (Ayçiçeği)"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              27.21297027075649,
+              41.69954600318089
+            ],
+            [
+              27.21197408874703,
+              41.69986997606423
+            ],
+            [
+              27.2109171462571,
+              41.6973792592731
+            ],
+            [
+              27.21110694461221,
+              41.69723790278172
+            ],
+            [
+              27.21135881145747,
+              41.69715569120189
+            ],
+            [
+              27.21158036369905,
+              41.69710910471412
+            ],
+            [
+              27.21176681796475,
+              41.69709715106539
+            ],
+            [
+              27.21205164036614,
+              41.69744286419722
+            ],
+            [
+              27.21213938062695,
+              41.69784467884303
+            ],
+            [
+              27.21225666302691,
+              41.69796891707293
+            ],
+            [
+              27.21253051439611,
+              41.69835401027962
+            ],
+            [
+              27.21243063765861,
+              41.69844732790973
+            ],
+            [
+              27.21251886644318,
+              41.69853609529775
+            ],
+            [
+              27.21252894224961,
+              41.6986259258541
+            ],
+            [
+              27.21258283241063,
+              41.69869469145155
+            ],
+            [
+              27.21275595923035,
+              41.69886032744964
+            ],
+            [
+              27.21285813479582,
+              41.69911675305882
+            ],
+            [
+              27.2129777222971,
+              41.69939560217768
+            ],
+            [
+              27.21297027075649,
+              41.69954600318089
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": 7,
+        "code": "P7",
+        "name": "7 No'lu Parsel",
+        "raw_kmz_name": "7 PARSEL",
+        "category": "Üretim Parseli",
+        "is_crop": true,
+        "area_da": 28.72,
+        "centroid_lon": 27.2108,
+        "centroid_lat": 41.698758,
+        "area_info": {
+          "alan_buyuklugu_kayit": "29 da (2026 kullanım kaydı: 6 da)",
+          "guncel_durum_kisa": "Ayçiçeği üretimi ve yulaf araştırma alanı (yulaf hasadı Mayıs 2026’da tamamlandı)"
+        },
+        "crop_history": {
+          "2024": {
+            "yil": "2024",
+            "urunler": "Arpa",
+            "cesitler": "Sultan",
+            "alan_kaydi": "27,5 da",
+            "ekim_dikim": "Arpa / Sultan / 09.11.2024",
+            "gubreleme": "Arpa: 20.20.0 20 kg/da",
+            "ilaclama": "Arpa: Defi 500 mL/da (16.11.2023); Azimut 75 mL/da (29.02.2024); Azimut 500 mL/da (02.05.2024)",
+            "sulama": "—",
+            "hasat_verim": "Arpa: 10.06.2024 hasat (500 kg/da)",
+            "genel_not": "—"
+          },
+          "2025": {
+            "yil": "2025",
+            "urunler": "Yulaf; Mısır",
+            "cesitler": "KVS Koleseus",
+            "alan_kaydi": "27,5 da",
+            "ekim_dikim": "03.06.2025 / Mısır (KVS Koleseus)",
+            "gubreleme": "14.02.2025 / Yulaf / Üre 15 kg/da; 25.06.2025 / Mısır / Üre 25 kg/da (ekimle beraber); 30.06.2025 / Mısır / Üre 20 kg/da",
+            "ilaclama": "10.03.2025 / Yulaf / Java Herbisit 70 mL/da; 28.06.2025 / Mısır / Flomax üstten",
+            "sulama": "—",
+            "hasat_verim": "28.05.2025 / Yulaf / Silaj (89,8 ton ürün); 24.09.2025 / Mısır / Dane",
+            "genel_not": "02.06.2025 ekim hazırlığı; 30.06.2025 mısır ara çapa yapıldı."
+          },
+          "2026": {
+            "yil": "2026",
+            "urunler": "Yulaf",
+            "cesitler": "—",
+            "alan_kaydi": "29 da; 20 da",
+            "ekim_dikim": "Yulaf",
+            "gubreleme": "21.01.2026 / Yulaf / Üre 15 kg/da",
+            "ilaclama": "Mart 2026 / Yulaf / Geniş yapraklı yabancı ot mücadelesi; 20.04.2026 / Yulaf / Pas hastalığı ilaçlaması",
+            "sulama": "—",
+            "hasat_verim": "30–31.05.2026 / Yulaf / Hasat gerçekleştirildi.",
+            "genel_not": "—"
+          }
+        },
+        "soil_summary": {
+          "analiz_yili": "2026",
+          "numune_sayisi": 1,
+          "pH": 7.81,
+          "pH_yorum": "Hafif Alkali",
+          "EC_dS_m": 0.42,
+          "EC_yorum": "Tuzsuz",
+          "kirec_yuzde": 11.9,
+          "kirec_yorum": "",
+          "OM_yuzde": 3.05,
+          "OM_yorum": "İyi",
+          "P2O5": 14.52,
+          "P_yorum": "Fazla",
+          "K2O": 72.08,
+          "K_yorum": "Yeterli",
+          "ozet": "pH 7.81 (Hafif Alkali); EC 0.42 dS/m (Tuzsuz); OM 3.05% (İyi); P2O5 14.52 kg/da (Fazla); K2O 72.08 kg/da (Yeterli)"
+        },
+        "events": [
+          {
+            "date": "2024-06-10",
+            "year": 2024,
+            "doy": 162,
+            "type": "Hasat",
+            "label": "Hasat (Arpa)"
+          },
+          {
+            "date": "2024-11-09",
+            "year": 2024,
+            "doy": 314,
+            "type": "Ekim",
+            "label": "Ekim (Arpa)"
+          },
+          {
+            "date": "2025-02-14",
+            "year": 2025,
+            "doy": 45,
+            "type": "Gübreleme",
+            "label": "Gübreleme (Yulaf)"
+          },
+          {
+            "date": "2025-03-10",
+            "year": 2025,
+            "doy": 69,
+            "type": "İlaçlama",
+            "label": "İlaçlama (Yulaf)"
+          },
+          {
+            "date": "2025-05-28",
+            "year": 2025,
+            "doy": 148,
+            "type": "Hasat",
+            "label": "Hasat (Yulaf)"
+          },
+          {
+            "date": "2025-06-03",
+            "year": 2025,
+            "doy": 154,
+            "type": "Ekim",
+            "label": "Ekim (Mısır)"
+          },
+          {
+            "date": "2025-06-28",
+            "year": 2025,
+            "doy": 179,
+            "type": "İlaçlama",
+            "label": "İlaçlama (Mısır)"
+          },
+          {
+            "date": "2025-06-30",
+            "year": 2025,
+            "doy": 181,
+            "type": "Gübreleme",
+            "label": "Gübreleme (Mısır)"
+          },
+          {
+            "date": "2025-09-24",
+            "year": 2025,
+            "doy": 267,
+            "type": "Hasat",
+            "label": "Hasat (Mısır)"
+          },
+          {
+            "date": "2026-01-21",
+            "year": 2026,
+            "doy": 21,
+            "type": "Gübreleme",
+            "label": "Gübreleme (Yulaf)"
+          },
+          {
+            "date": "2026-03-10",
+            "year": 2026,
+            "doy": 69,
+            "type": "İlaçlama",
+            "label": "İlaçlama (Yulaf)"
+          },
+          {
+            "date": "2026-04-20",
+            "year": 2026,
+            "doy": 110,
+            "type": "İlaçlama",
+            "label": "İlaçlama (Yulaf)"
+          },
+          {
+            "date": "2026-05-30",
+            "year": 2026,
+            "doy": 150,
+            "type": "Hasat",
+            "label": "Hasat (Yulaf)"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              27.21094066143081,
+              41.70018143722646
+            ],
+            [
+              27.20961593289536,
+              41.69782163907747
+            ],
+            [
+              27.2108611656092,
+              41.69737372723315
+            ],
+            [
+              27.21188941959003,
+              41.69989707827064
+            ],
+            [
+              27.21094066143081,
+              41.70018143722646
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": 8,
+        "code": "P8",
+        "name": "8 No'lu Parsel",
+        "raw_kmz_name": "8 PARSEL",
+        "category": "Üretim Parseli",
+        "is_crop": true,
+        "area_da": 23.59,
+        "centroid_lon": 27.20951,
+        "centroid_lat": 41.699396,
+        "area_info": {
+          "alan_buyuklugu_kayit": "23 da",
+          "guncel_durum_kisa": "Buğday araştırma alanı"
+        },
+        "crop_history": {
+          "2024": {
+            "yil": "2024",
+            "urunler": "Buğday",
+            "cesitler": "Rumeli",
+            "alan_kaydi": "23 da",
+            "ekim_dikim": "Buğday / Rumeli / 08.11.2023",
+            "gubreleme": "—",
+            "ilaclama": "Buğday: Defi 500 mL/da (16.11.2023); Azimut Pas (07.05.2024)",
+            "sulama": "—",
+            "hasat_verim": "—",
+            "genel_not": "—"
+          },
+          "2025": {
+            "yil": "2025",
+            "urunler": "Ayçiçeği",
+            "cesitler": "2259CL",
+            "alan_kaydi": "23 da; 3 da; 3 da",
+            "ekim_dikim": "26.03.2025 / Ayçiçeği (2259CL, araştırma); 16.04.2025 / Ayçiçeği (araştırma)",
+            "gubreleme": "—",
+            "ilaclama": "—",
+            "sulama": "—",
+            "hasat_verim": "26.08.2025 / Ayçiçeği",
+            "genel_not": "Araştırma parseli uygulaması."
+          },
+          "2026": {
+            "yil": "2026",
+            "urunler": "Buğday",
+            "cesitler": "—",
+            "alan_kaydi": "23 da; 20 da",
+            "ekim_dikim": "—",
+            "gubreleme": "—",
+            "ilaclama": "20.04.2025 / Yukata Pas; 23.05.2025 / Yukata Pas Süne",
+            "sulama": "—",
+            "hasat_verim": "02.07.2025 / Buğday / Dane",
+            "genel_not": "05.03.2025 toprak işleme; araştırma alanı izleme notları."
+          }
+        },
+        "soil_summary": {
+          "analiz_yili": "2024",
+          "numune_sayisi": 1,
+          "pH": 7.57,
+          "pH_yorum": "Hafif Alkali",
+          "EC_dS_m": 0.58,
+          "EC_yorum": "Tuzsuz",
+          "kirec_yuzde": 13.3,
+          "kirec_yorum": "Orta Kireçli",
+          "OM_yuzde": 2.32,
+          "OM_yorum": "Orta",
+          "P2O5": 15.51,
+          "P_yorum": "Fazla",
+          "K2O": 66.4,
+          "K_yorum": "Yeterli",
+          "ozet": "pH 7.57 (Hafif Alkali); EC 0.58 dS/m (Tuzsuz); OM 2.32% (Orta); P2O5 15.51 kg/da (Fazla); K2O 66.40 kg/da (Yeterli)"
+        },
+        "events": [
+          {
+            "date": "2025-03-26",
+            "year": 2025,
+            "doy": 85,
+            "type": "Ekim",
+            "label": "Ekim (Ayçiçeği)"
+          },
+          {
+            "date": "2025-07-02",
+            "year": 2025,
+            "doy": 183,
+            "type": "Hasat",
+            "label": "Hasat (Buğday)"
+          },
+          {
+            "date": "2025-08-26",
+            "year": 2025,
+            "doy": 238,
+            "type": "Hasat",
+            "label": "Hasat (Ayçiçeği)"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              27.21063202873649,
+              41.70029709877232
+            ],
+            [
+              27.20967471035964,
+              41.70060263344663
+            ],
+            [
+              27.20929801012593,
+              41.7000028261615
+            ],
+            [
+              27.20917418358403,
+              41.69996064096985
+            ],
+            [
+              27.20849705038078,
+              41.69890934258254
+            ],
+            [
+              27.20925147729702,
+              41.69795076721505
+            ],
+            [
+              27.21063202873649,
+              41.70029709877232
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": 9,
+        "code": "BAG",
+        "name": "Bağ Alanı",
+        "raw_kmz_name": "BAĞ",
+        "category": "Bahçe / Bağ",
+        "is_crop": true,
+        "area_da": 3.9,
+        "centroid_lon": 27.213713,
+        "centroid_lat": 41.704558,
+        "area_info": {
+          "alan_buyuklugu_kayit": "3,58–4 da",
+          "guncel_durum_kisa": "Sofralık üzüm üretimi; Mart budama-bakım ve Ağustos–Eylül 2026 hasadı tamamlandı"
+        },
+        "crop_history": {
+          "2024": {
+            "yil": "2024",
+            "urunler": "Üzüm",
+            "cesitler": "—",
+            "alan_kaydi": "3,7 da",
+            "ekim_dikim": "Üzüm / 13.04.2018",
+            "gubreleme": "—",
+            "ilaclama": "—",
+            "sulama": "—",
+            "hasat_verim": "—",
+            "genel_not": "—"
+          },
+          "2025": {
+            "yil": "2025",
+            "urunler": "Üzüm",
+            "cesitler": "—",
+            "alan_kaydi": "3,7 da",
+            "ekim_dikim": "—",
+            "gubreleme": "—",
+            "ilaclama": "—",
+            "sulama": "—",
+            "hasat_verim": "20.08–23.09.2025 / Üzüm hasadı yapıldı",
+            "genel_not": "—"
+          },
+          "2026": {
+            "yil": "2026",
+            "urunler": "Üzüm",
+            "cesitler": "—",
+            "alan_kaydi": "3,7 da",
+            "ekim_dikim": "—",
+            "gubreleme": "—",
+            "ilaclama": "—",
+            "sulama": "—",
+            "hasat_verim": "07.08–04.09.2026 / Üzüm hasadı gerçekleştirildi.",
+            "genel_not": "Mart 2026: Budama ve sezonluk bakım işlemleri yapıldı."
+          }
+        },
+        "soil_summary": {},
+        "events": [
+          {
+            "date": "2025-08-20",
+            "year": 2025,
+            "doy": 232,
+            "type": "Hasat",
+            "label": "Hasat (Üzüm)"
+          },
+          {
+            "date": "2026-03-15",
+            "year": 2026,
+            "doy": 74,
+            "type": "Bakım",
+            "label": "Bakım (Üzüm)"
+          },
+          {
+            "date": "2026-08-07",
+            "year": 2026,
+            "doy": 219,
+            "type": "Hasat",
+            "label": "Hasat (Üzüm)"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              27.2143307820789,
+              41.70426909793527
+            ],
+            [
+              27.21412073937391,
+              41.70447962892106
+            ],
+            [
+              27.21404572974436,
+              41.70451865997344
+            ],
+            [
+              27.21378619919529,
+              41.70495779624996
+            ],
+            [
+              27.21374189283896,
+              41.70498416076057
+            ],
+            [
+              27.21365468867455,
+              41.70494556704438
+            ],
+            [
+              27.21307125980098,
+              41.70447839044186
+            ],
+            [
+              27.21393791491985,
+              41.70428653508954
+            ],
+            [
+              27.21429478186149,
+              41.70421236971783
+            ],
+            [
+              27.21432460556499,
+              41.70422154965792
+            ],
+            [
+              27.2143307820789,
+              41.70426909793527
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": 0,
+        "code": "DEPO",
+        "name": "Depo - Atölye",
+        "raw_kmz_name": "DEPO-ATÖLYE",
+        "category": "Yerleşke",
+        "is_crop": false,
+        "area_da": 11.52,
+        "centroid_lon": 27.208523,
+        "centroid_lat": 41.700386,
+        "area_info": {},
+        "crop_history": {},
+        "soil_summary": {},
+        "events": []
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              27.20959089168546,
+              41.70060153343543
+            ],
+            [
+              27.20877419603607,
+              41.70084043286401
+            ],
+            [
+              27.2082325217504,
+              41.70099661289633
+            ],
+            [
+              27.20756931835324,
+              41.6998757466998
+            ],
+            [
+              27.20775272775845,
+              41.699701703833
+            ],
+            [
+              27.2078834914712,
+              41.69953365532425
+            ],
+            [
+              27.20820434826936,
+              41.70017560752802
+            ],
+            [
+              27.20836935798139,
+              41.70013404830348
+            ],
+            [
+              27.20846008909617,
+              41.70025657498478
+            ],
+            [
+              27.20917869097611,
+              41.70000835067928
+            ],
+            [
+              27.20959089168546,
+              41.70060153343543
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": 0,
+        "code": "FUTBOL",
+        "name": "Futbol Sahası",
+        "raw_kmz_name": "FUTBOL SAHASI",
+        "category": "Yerleşke",
+        "is_crop": false,
+        "area_da": 6.31,
+        "centroid_lon": 27.208535,
+        "centroid_lat": 41.699635,
+        "area_info": {},
+        "crop_history": {},
+        "soil_summary": {},
+        "events": []
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              27.20911929910923,
+              41.69996843938008
+            ],
+            [
+              27.20851672737434,
+              41.70020643702895
+            ],
+            [
+              27.2079961968108,
+              41.69943928795252
+            ],
+            [
+              27.20846768905947,
+              41.69896659330817
+            ],
+            [
+              27.20911929910923,
+              41.69996843938008
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": 0,
+        "code": "GUVENLIK",
+        "name": "Güvenlik",
+        "raw_kmz_name": "GÜVENLİK KULÜBESİ",
+        "category": "Yerleşke",
+        "is_crop": false,
+        "area_da": 0.56,
+        "centroid_lon": 27.207882,
+        "centroid_lat": 41.702854,
+        "area_info": {},
+        "crop_history": {},
+        "soil_summary": {},
+        "events": []
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              27.20804327792537,
+              41.70284163637695
+            ],
+            [
+              27.20799738730475,
+              41.70294088682704
+            ],
+            [
+              27.20778023946806,
+              41.702986171035
+            ],
+            [
+              27.20769695633594,
+              41.70280853215311
+            ],
+            [
+              27.20800173860493,
+              41.70271464500319
+            ],
+            [
+              27.20804327792537,
+              41.70284163637695
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": 0,
+        "code": "IDARI",
+        "name": "İdari Bina",
+        "raw_kmz_name": "İDARİ BİNA",
+        "category": "Yerleşke",
+        "is_crop": false,
+        "area_da": 15.41,
+        "centroid_lon": 27.208198,
+        "centroid_lat": 41.702019,
+        "area_info": {},
+        "crop_history": {},
+        "soil_summary": {},
+        "events": []
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              27.20808433825273,
+              41.7028729777558
+            ],
+            [
+              27.20807397869939,
+              41.70272135687974
+            ],
+            [
+              27.20737596109088,
+              41.70137706196172
+            ],
+            [
+              27.20741441938389,
+              41.70127179803007
+            ],
+            [
+              27.20816221298195,
+              41.70103486454848
+            ],
+            [
+              27.20824942084163,
+              41.70116796986088
+            ],
+            [
+              27.20901828721566,
+              41.70265768075805
+            ],
+            [
+              27.20896982924738,
+              41.70278841894894
+            ],
+            [
+              27.20815167387733,
+              41.70298013675937
+            ],
+            [
+              27.20808433825273,
+              41.7028729777558
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": 0,
+        "code": "LOJMAN",
+        "name": "Lojmanlar",
+        "raw_kmz_name": "LOJMANLAR",
+        "category": "Yerleşke",
+        "is_crop": false,
+        "area_da": 8.31,
+        "centroid_lon": 27.207517,
+        "centroid_lat": 41.700685,
+        "area_info": {},
+        "crop_history": {},
+        "soil_summary": {},
+        "events": []
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              27.20816210457809,
+              41.70101121450703
+            ],
+            [
+              27.20738923246498,
+              41.70126994029359
+            ],
+            [
+              27.20730699545382,
+              41.70128776177541
+            ],
+            [
+              27.20693287862475,
+              41.70057534898094
+            ],
+            [
+              27.20755066516449,
+              41.69991675362847
+            ],
+            [
+              27.20816210457809,
+              41.70101121450703
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": 0,
+        "code": "YESIL",
+        "name": "Yeşil Alan",
+        "raw_kmz_name": "YEŞİ ALAN",
+        "category": "Yerleşke",
+        "is_crop": false,
+        "area_da": 6.3,
+        "centroid_lon": 27.2074,
+        "centroid_lat": 41.701811,
+        "area_info": {},
+        "crop_history": {},
+        "soil_summary": {},
+        "events": []
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              27.2079910496897,
+              41.70270742925003
+            ],
+            [
+              27.20768349732544,
+              41.70280400844761
+            ],
+            [
+              27.20730385474429,
+              41.70198350414022
+            ],
+            [
+              27.20715192262812,
+              41.70163963334597
+            ],
+            [
+              27.20701704804612,
+              41.70132432307408
+            ],
+            [
+              27.20679462764192,
+              41.70087112155233
+            ],
+            [
+              27.20679866460107,
+              41.70081158210589
+            ],
+            [
+              27.20687676243293,
+              41.70062317233939
+            ],
+            [
+              27.20691548901247,
+              41.70059176522443
+            ],
+            [
+              27.2080417606373,
+              41.70268802781308
+            ],
+            [
+              27.2079910496897,
+              41.70270742925003
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

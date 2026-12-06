@@ -1,0 +1,8 @@
+numpy
+pandas
+shapely
+pyproj
+rasterio
+openpyxl
+Pillow
+requests

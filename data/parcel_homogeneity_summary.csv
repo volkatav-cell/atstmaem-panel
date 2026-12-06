@@ -1,0 +1,10 @@
+parcel_code,parcel_name,area_da,n_pixels,n_active_dates,n_years,homogeneity_score_pct,strong_pct,weak_pct,unstable_pct,spatial_cv_pct,mean_temporal_sd
+P1,1 No'lu Parsel,38.95,389,142,6,12.3,59.4,27.5,0.8,18.76,8.39
+P2,2 No'lu Parsel,30.53,305,110,6,20.3,42.0,30.2,7.5,8.2,11.71
+P3,3 No'lu Parsel,25.36,253,104,6,29.2,43.9,22.5,4.3,10.89,7.19
+P4,4 No'lu Parsel,22.12,220,39,5,3.2,6.8,34.1,55.9,10.42,20.31
+P5,5 No'lu Parsel,32.79,326,50,4,2.5,3.7,44.5,49.4,15.28,22.85
+P6,6 No'lu Parsel,26.24,264,112,6,28.8,36.0,22.0,13.3,9.04,10.14
+P7,7 No'lu Parsel,28.72,287,164,6,69.7,9.4,15.7,5.2,5.45,7.49
+P8,8 No'lu Parsel,23.59,234,96,6,54.7,16.7,11.5,17.1,7.25,10.19
+BAG,Bağ Alanı,3.9,40,61,6,80.0,5.0,5.0,10.0,3.06,7.87

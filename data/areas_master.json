@@ -1,0 +1,1103 @@
+{
+  "institute_short": "ATSTMAEM",
+  "institute_full": "Kırklareli Atatürk Toprak Su ve Tarımsal Meteoroloji Araştırma Enstitüsü",
+  "top_photos": {
+    "drone_merkez": "media/top/drone-merkez-2026.jpg",
+    "alan_haritasi": "media/top/alan-haritasi.jpg"
+  },
+  "home_general_photos": [
+    "media/general/genel-01.jpg",
+    "media/general/genel-02.jpg",
+    "media/general/genel-03.jpg",
+    "media/general/genel-04.jpg",
+    "media/general/genel-05.jpg",
+    "media/general/genel-06.jpg",
+    "media/general/genel-07.jpg",
+    "media/general/genel-08.jpg",
+    "media/general/genel-09.jpg",
+    "media/general/genel-10.jpg"
+  ],
+  "kpi_totals": {
+    "merkez_da": 232.2,
+    "merkez_parsel": 9,
+    "kesan_da": 270.0,
+    "toplam_da": 502.2,
+    "toplam_alan_karti": 14
+  },
+  "areas": [
+    {
+      "code": "P1",
+      "group": "merkez",
+      "has_satellite": true,
+      "slug": "p1",
+      "short_label": "P1",
+      "name": "1 No'lu Parsel",
+      "type": "Üretim parseli",
+      "area_da": 38.94,
+      "area_text": "39 da (2026 üretim kaydı: 35 da)",
+      "current_status": "Yulaf sonrası ikinci ürün ayçiçeği hasadı tamamlandı / merkez üretim parseli",
+      "notes": "Alan büyüklüğü plandaki ve üretim kaydındaki değerle birlikte gösterilebilir.",
+      "production_history": [
+        {
+          "yil": "2024",
+          "urunler": "Arpa; Silajlık mısır",
+          "cesitler": "Sultan; KOLOSSEUS",
+          "alan_kaydi": "35 da",
+          "ekim_dikim": "Arpa / Sultan / 09.11.2024; Silajlık mısır / KOLOSSEUS / 02.07.2024",
+          "gubreleme": "Arpa: 20.20.0 20 kg/da",
+          "ilaclama": "Arpa: Defi 500 mL/da (16.11.2023); Azimut 75 mL/da (29.02.2024); Azimut 500 mL/da (02.05.2024)",
+          "sulama": "—",
+          "hasat_verim": "Arpa: 10.06.2024 (500 kg/da verim); Silajlık mısır: 25.10.2024 (5.000 kg/da verim)",
+          "genel_not": "—"
+        },
+        {
+          "yil": "2025",
+          "urunler": "Yulaf; Mısır",
+          "cesitler": "Sebat; Şahin-Kaleseus ort",
+          "alan_kaydi": "39 da; 34 da; 31 da",
+          "ekim_dikim": "03.06.2025 / Mısır / Çeşit: Şahin-Kaleseus ort",
+          "gubreleme": "14.02.2025 / Yulaf (Sebat) / Üre 15 kg/da; 26.03.2025 / Yulaf / Üre 10 kg/da; 25.06.2025 / Mısır / Üre 25 kg/da (ekimle beraber); 30.06.2025 / Mısır / Üre 20 kg/da",
+          "ilaclama": "10.03.2025 / Yulaf / Java Herbisit 70 mL/da; 28.06.2025 / Mısır / Flomax (yab. ot) üstten",
+          "sulama": "—",
+          "hasat_verim": "28.05.2025 / Yulaf / Silaj (152,6 ton ürün); 24.09.2025 / Mısır / Silaj",
+          "genel_not": "02.06.2025: Yulaf biçimi sonrası mısır ekimi için toprak hazırlığı yapıldı."
+        },
+        {
+          "yil": "2026",
+          "urunler": "Yulaf; Ayçiçeği",
+          "cesitler": "Kahraman; Sebat; TR 2242 CL, SUN 2259 CL",
+          "alan_kaydi": "39 da; 34 da",
+          "ekim_dikim": "17.11.2025 / Yulaf (Kahraman); 03.06.2026 / Ayçiçeği (TR 2242 CL, SUN 2259 CL)",
+          "gubreleme": "21.01.2026 / Yulaf / Üre 15 kg/da; 03.06.2026 / Ayçiçeği / 15-15-15 kompoze 20 kg/da; 14.07.2026 / Ayçiçeği / Üre 10 kg/da",
+          "ilaclama": "Mart 2026 / Yulaf / Geniş yapraklı yabancı ot mücadelesi; 20.04.2026 / Yulaf / Pas hastalığı ilaçlaması; 03.06.2026 / Ayçiçeği / Çıkış öncesi yabancı ot ilacı; 07.07.2026 / Ayçiçeği / Intervix Plus 200 mL/da + Helga Super 100 mL/da",
+          "sulama": "—",
+          "hasat_verim": "30–31.05.2026 / Yulaf / Hasat gerçekleştirildi; 21.10.2026 / Ayçiçeği / İkinci ürün hasadı gerçekleştirildi.",
+          "genel_not": "Yulaf hasadı sonrasında alan ayçiçeği ekimi için hazırlandı."
+        }
+      ],
+      "soil_chemical": {
+        "analiz_yili": "2026",
+        "numune_sayisi": 1,
+        "pH": 7.67,
+        "pH_yorum": "Hafif Alkali",
+        "EC_dS_m": 0.41,
+        "EC_yorum": "Tuzsuz",
+        "kirec_yuzde": 6.18,
+        "kirec_yorum": "",
+        "OM_yuzde": 1.86,
+        "OM_yorum": "Az",
+        "P2O5": 3.61,
+        "P_yorum": "Az",
+        "K2O": 78.62,
+        "K_yorum": "Yeterli",
+        "ozet": "pH 7.67 (Hafif Alkali); EC 0.41 dS/m (Tuzsuz); OM 1.86% (Az); P2O5 3.61 kg/da (Az); K2O 78.62 kg/da (Yeterli)"
+      },
+      "soil_physical": [
+        {
+          "lab_no": "—",
+          "derinlik_cm": "0-30",
+          "kil_pct": 30.63,
+          "silt_pct": 26.08,
+          "kum_pct": 43.28,
+          "bunye_sinifi": "Killi Tın",
+          "tarla_kapasitesi_pct": 20.07,
+          "solma_noktasi_pct": 14.05
+        },
+        {
+          "lab_no": "—",
+          "derinlik_cm": "30-60",
+          "kil_pct": 24.38,
+          "silt_pct": 19.83,
+          "kum_pct": 55.78,
+          "bunye_sinifi": "Kumlu Killi Tın",
+          "tarla_kapasitesi_pct": 14.97,
+          "solma_noktasi_pct": 9.02
+        },
+        {
+          "lab_no": "—",
+          "derinlik_cm": "60-90",
+          "kil_pct": 28.55,
+          "silt_pct": 21.92,
+          "kum_pct": 49.53,
+          "bunye_sinifi": "Kumlu Killi Tın",
+          "tarla_kapasitesi_pct": 22.41,
+          "solma_noktasi_pct": 16.34
+        }
+      ],
+      "photos": [
+        "media/areas/p1/p1-01.jpg",
+        "media/areas/p1/p1-02.jpg",
+        "media/areas/p1/p1-03.jpg",
+        "media/areas/p1/p1-04.jpg",
+        "media/areas/p1/p1-05.jpg"
+      ],
+      "cover_photo": "media/areas/p1/p1-01.jpg"
+    },
+    {
+      "code": "P2",
+      "group": "merkez",
+      "has_satellite": true,
+      "slug": "p2",
+      "short_label": "P2",
+      "name": "2 No'lu Parsel",
+      "type": "Üretim parseli / kısmen araştırma",
+      "area_da": 30.52,
+      "area_text": "30 da (2026 üretim kaydı: 27 da)",
+      "current_status": "Yulaf sonrası ikinci ürün ayçiçeği hasadı tamamlandı; küçük araştırma alanı not olarak geçebilir",
+      "notes": "Araştırma alt alanları ayrı kart yapılmayacak.",
+      "production_history": [
+        {
+          "yil": "2024",
+          "urunler": "Buğday; Silajlık mısır",
+          "cesitler": "Rumeli; KOLOSSEUS",
+          "alan_kaydi": "30 da",
+          "ekim_dikim": "Buğday / Rumeli / 08.11.2023; Silajlık mısır / KOLOSSEUS / 02.07.2024",
+          "gubreleme": "Buğday: 20.20.0 20 kg/da; Silajlık mısır: 25.10.2024",
+          "ilaclama": "Buğday: Defi 500 mL/da (16.11.2023)",
+          "sulama": "—",
+          "hasat_verim": "Silajlık mısır: 25.10.2024 (5.000 kg/da verim)",
+          "genel_not": "—"
+        },
+        {
+          "yil": "2025",
+          "urunler": "Yulaf; Mısır",
+          "cesitler": "—",
+          "alan_kaydi": "30 da",
+          "ekim_dikim": "03.06.2025 / Mısır",
+          "gubreleme": "14.02.2025 / Yulaf / Üre 15 kg/da; 25.06.2025 / Mısır / Üre 25 kg/da (ekimle beraber); 30.06.2025 / Mısır / Üre 20 kg/da",
+          "ilaclama": "10.03.2025 / Yulaf / Java Herbisit 70 mL/da; 28.06.2025 / Mısır / Flomax (yab. ot) üstten",
+          "sulama": "—",
+          "hasat_verim": "28.05.2025 / Yulaf / Silaj (116,7 ton ürün); 24.09.2025 / Mısır / Dane",
+          "genel_not": "02.06.2025: Yulaf biçimi sonrası mısır ekimi için işleme yapıldı."
+        },
+        {
+          "yil": "2026",
+          "urunler": "Yulaf; Ayçiçeği",
+          "cesitler": "Kahraman; TR 2242 CL, SUN 2259 CL",
+          "alan_kaydi": "30 da; 26 da",
+          "ekim_dikim": "17.11.2025 / Yulaf (Kahraman); 03.06.2026 / Ayçiçeği (TR 2242 CL, SUN 2259 CL)",
+          "gubreleme": "21.01.2026 / Yulaf / Üre 15 kg/da; 03.06.2026 / Ayçiçeği / 15-15-15 kompoze 20 kg/da; 14.07.2026 / Ayçiçeği / Üre 10 kg/da",
+          "ilaclama": "Mart 2026 / Yulaf / Geniş yapraklı yabancı ot mücadelesi; 20.04.2026 / Yulaf / Pas hastalığı ilaçlaması; 03.06.2026 / Ayçiçeği / Çıkış öncesi yabancı ot ilacı; 07.07.2026 / Ayçiçeği / Intervix Plus 200 mL/da + Helga Super 100 mL/da",
+          "sulama": "—",
+          "hasat_verim": "30–31.05.2026 / Yulaf / Hasat gerçekleştirildi; 21.10.2026 / Ayçiçeği / İkinci ürün hasadı gerçekleştirildi.",
+          "genel_not": "Yulaf hasadı sonrasında alan ayçiçeği ekimi için hazırlandı."
+        }
+      ],
+      "soil_chemical": {
+        "analiz_yili": "2026",
+        "numune_sayisi": 1,
+        "pH": 7.92,
+        "pH_yorum": "Hafif Alkali",
+        "EC_dS_m": 0.43,
+        "EC_yorum": "Tuzsuz",
+        "kirec_yuzde": 7.63,
+        "kirec_yorum": "",
+        "OM_yuzde": 2.3,
+        "OM_yorum": "Orta",
+        "P2O5": 3.7,
+        "P_yorum": "Az",
+        "K2O": 74.78,
+        "K_yorum": "Yeterli",
+        "ozet": "pH 7.92 (Hafif Alkali); EC 0.43 dS/m (Tuzsuz); OM 2.30% (Orta); P2O5 3.70 kg/da (Az); K2O 74.78 kg/da (Yeterli)"
+      },
+      "soil_physical": [
+        {
+          "lab_no": "A-21",
+          "derinlik_cm": "0-30",
+          "kil_pct": 30.63,
+          "silt_pct": 24.0,
+          "kum_pct": 45.37,
+          "bunye_sinifi": "Kumlu Killi Tın",
+          "tarla_kapasitesi_pct": 24.01,
+          "solma_noktasi_pct": 16.89
+        },
+        {
+          "lab_no": "A-22",
+          "derinlik_cm": "30-60",
+          "kil_pct": 30.63,
+          "silt_pct": 26.08,
+          "kum_pct": 43.28,
+          "bunye_sinifi": "Killi Tın",
+          "tarla_kapasitesi_pct": 22.63,
+          "solma_noktasi_pct": 15.31
+        },
+        {
+          "lab_no": "A-23",
+          "derinlik_cm": "60-90",
+          "kil_pct": 22.3,
+          "silt_pct": 21.92,
+          "kum_pct": 55.78,
+          "bunye_sinifi": "Kumlu Killi Tın",
+          "tarla_kapasitesi_pct": 18.91,
+          "solma_noktasi_pct": 12.07
+        }
+      ],
+      "photos": [
+        "media/areas/p2/p2-01.jpg",
+        "media/areas/p2/p2-02.jpg",
+        "media/areas/p2/p2-03.jpg",
+        "media/areas/p2/p2-04.jpg",
+        "media/areas/p2/p2-05.jpg"
+      ],
+      "cover_photo": "media/areas/p2/p2-01.jpg"
+    },
+    {
+      "code": "P3",
+      "group": "merkez",
+      "has_satellite": true,
+      "slug": "p3",
+      "short_label": "P3",
+      "name": "3 No'lu Parsel",
+      "type": "Üretim parseli",
+      "area_da": 25.33,
+      "area_text": "25 da",
+      "current_status": "Yulaf sonrası ikinci ürün ayçiçeği hasadı tamamlandı",
+      "notes": "P3 ve P6 2026 toplam yulaf ürünü 57 ton olarak kaydedildi.",
+      "production_history": [
+        {
+          "yil": "2024",
+          "urunler": "Ayçiçeği",
+          "cesitler": "22-59CL",
+          "alan_kaydi": "20 da",
+          "ekim_dikim": "Ayçiçeği / 22-59CL / 03.04.2024",
+          "gubreleme": "—",
+          "ilaclama": "Ayçiçeği: Intervix Pro (06.05.2024)",
+          "sulama": "—",
+          "hasat_verim": "255 kg/da verim",
+          "genel_not": "—"
+        },
+        {
+          "yil": "2025",
+          "urunler": "Yulaf; Mısır",
+          "cesitler": "—",
+          "alan_kaydi": "20 da",
+          "ekim_dikim": "03.06.2025 / Mısır",
+          "gubreleme": "14.02.2025 / Yulaf / Üre 15 kg/da; 25.06.2025 / Mısır / Üre 25 kg/da (ekimle beraber); 30.06.2025 / Mısır / Üre 20 kg/da",
+          "ilaclama": "10.03.2025 / Yulaf / Java Herbisit 70 mL/da; 28.06.2025 / Mısır / Flomax (yab. ot) üstten",
+          "sulama": "—",
+          "hasat_verim": "28.05.2025 / Yulaf / Silaj (103,2 ton ürün); 24.09.2025 / Mısır / Silaj",
+          "genel_not": "02.06.2025: Yulaf biçimi sonrası mısır ekimi için işleme yapıldı."
+        },
+        {
+          "yil": "2026",
+          "urunler": "Yulaf; Ayçiçeği",
+          "cesitler": "Kahraman; Pioneer 130",
+          "alan_kaydi": "25 da; 23 da",
+          "ekim_dikim": "02.11.2025 / Yulaf (Kahraman); 03.06.2026 / Ayçiçeği (Pioneer 130)",
+          "gubreleme": "21.01.2026 / Yulaf / Üre 15 kg/da; 03.06.2026 / Ayçiçeği / 15-15-15 kompoze 20 kg/da; 14.07.2026 / Ayçiçeği / Üre 10 kg/da",
+          "ilaclama": "Mart 2026 / Yulaf / Geniş yapraklı yabancı ot mücadelesi; 20.04.2026 / Yulaf / Pas hastalığı ilaçlaması; 03.06.2026 / Ayçiçeği / Çıkış öncesi yabancı ot ilacı; 07.07.2026 / Ayçiçeği / Intervix Plus 200 mL/da + Helga Super 100 mL/da",
+          "sulama": "—",
+          "hasat_verim": "30–31.05.2026 / Yulaf / Hasat gerçekleştirildi; 21.10.2026 / Ayçiçeği / İkinci ürün hasadı gerçekleştirildi.",
+          "genel_not": "P3 ve P6 parsellerinden elde edilen 2026 toplam yulaf ürünü 57 tondur; parsel bazında dağılım kesinleşmemiştir."
+        }
+      ],
+      "soil_chemical": {
+        "analiz_yili": "2024",
+        "numune_sayisi": 2,
+        "pH": 7.85,
+        "pH_yorum": "Hafif Alkali",
+        "EC_dS_m": 0.34,
+        "EC_yorum": "Tuzsuz",
+        "kirec_yuzde": 8.97,
+        "kirec_yorum": "Orta Kireçli",
+        "OM_yuzde": 1.52,
+        "OM_yorum": "Az",
+        "P2O5": 6.84,
+        "P_yorum": "Az; Yeterli",
+        "K2O": 137.2,
+        "K_yorum": "Yeterli",
+        "ozet": "pH 7.85 (Hafif Alkali); EC 0.34 dS/m (Tuzsuz); OM 1.52% (Az); P2O5 6.84 kg/da (Az; Yeterli); K2O 137.20 kg/da (Yeterli)"
+      },
+      "soil_physical": [
+        {
+          "lab_no": "A-24",
+          "derinlik_cm": "0-30",
+          "kil_pct": 26.47,
+          "silt_pct": 28.17,
+          "kum_pct": 45.37,
+          "bunye_sinifi": "Tın",
+          "tarla_kapasitesi_pct": 18.27,
+          "solma_noktasi_pct": 11.94
+        },
+        {
+          "lab_no": "A-25",
+          "derinlik_cm": "30-60",
+          "kil_pct": 26.47,
+          "silt_pct": 30.25,
+          "kum_pct": 43.28,
+          "bunye_sinifi": "Tın",
+          "tarla_kapasitesi_pct": 18.71,
+          "solma_noktasi_pct": 10.1
+        },
+        {
+          "lab_no": "A-26",
+          "derinlik_cm": "60-90",
+          "kil_pct": 28.55,
+          "silt_pct": 28.17,
+          "kum_pct": 43.28,
+          "bunye_sinifi": "Tın",
+          "tarla_kapasitesi_pct": 19.79,
+          "solma_noktasi_pct": 11.01
+        }
+      ],
+      "photos": [
+        "media/areas/p3/p3-01.jpg",
+        "media/areas/p3/p3-02.jpg",
+        "media/areas/p3/p3-03.jpg",
+        "media/areas/p3/p3-04.jpg"
+      ],
+      "cover_photo": "media/areas/p3/p3-01.jpg"
+    },
+    {
+      "code": "P4",
+      "group": "merkez",
+      "has_satellite": true,
+      "slug": "p4",
+      "short_label": "P4",
+      "name": "4 No'lu Parsel",
+      "type": "Üretim / özel alan",
+      "area_da": 21.97,
+      "area_text": "22 da",
+      "current_status": "Ayçiçeği hasadı sonrası 13.11.2026’da Rumeli çeşidi buğday ekildi; parsel içinde yapay mera bulunuyor",
+      "notes": "Yapay mera alanı P4 içerisinde yer almakta olup ayrı başlık altında da izlenmektedir.",
+      "production_history": [
+        {
+          "yil": "2024",
+          "urunler": "Ayçiçeği",
+          "cesitler": "LG50559 CLP",
+          "alan_kaydi": "21 da",
+          "ekim_dikim": "Ayçiçeği / LG50559 CLP / 04.04.2024",
+          "gubreleme": "Ayçiçeği: 20 kg/da üre (15.05.2024)",
+          "ilaclama": "Ayçiçeği: Granstar (06.05.2024)",
+          "sulama": "—",
+          "hasat_verim": "Ayçiçeği: 01.07.2024 hasat",
+          "genel_not": "—"
+        },
+        {
+          "yil": "2025",
+          "urunler": "Yulaf; Ayçiçek; Yapay Mera",
+          "cesitler": "3054 LG Limagri",
+          "alan_kaydi": "21 da; 2 da",
+          "ekim_dikim": "26.03.2025 / Ayçiçek (3054 LG Limagri)",
+          "gubreleme": "14.02.2025 / Yulaf / Üre 15 kg/da",
+          "ilaclama": "10.03.2025 / Yulaf / Java Herbisit 70 mL/da",
+          "sulama": "—",
+          "hasat_verim": "28.05.2025 / Yulaf / Silaj; 26.08.2025 / Ayçiçek",
+          "genel_not": "Alanın bir kısmı yapay mera olarak kullanılmaktadır."
+        },
+        {
+          "yil": "2026",
+          "urunler": "Ayçiçeği; Yapay Mera; Buğday",
+          "cesitler": "Pioneer 130; Rumeli",
+          "alan_kaydi": "22 da; 10 da",
+          "ekim_dikim": "15–17.04.2026 / Ayçiçeği (Pioneer 130); 13.11.2026 / Buğday (Rumeli)",
+          "gubreleme": "10.04.2026 / Ayçiçeği / 15-15-15-Zn 20 kg/da",
+          "ilaclama": "23.03.2026 / Ayçiçeği / Intervix Plus 200 mL/da; 10.04.2026 / Ayçiçeği / Beststok 20 mL/da",
+          "sulama": "—",
+          "hasat_verim": "Eylül 2026 / 1. ürün ayçiçeği hasadı gerçekleştirildi; 20.05.2026 / Yapay Mera / 130 balya (~2,6 ton)",
+          "genel_not": "Alanın bir kısmı yapay meradır (130 balya × ~20 kg = ~2,6 ton)."
+        }
+      ],
+      "soil_chemical": {
+        "analiz_yili": "2026",
+        "numune_sayisi": 1,
+        "pH": 7.8,
+        "pH_yorum": "Hafif Alkali",
+        "EC_dS_m": 0.47,
+        "EC_yorum": "Tuzsuz",
+        "kirec_yuzde": 12.9,
+        "kirec_yorum": "Orta Kireçli",
+        "OM_yuzde": 2.2,
+        "OM_yorum": "Orta",
+        "P2O5": 3.5,
+        "P_yorum": "Az",
+        "K2O": 64.4,
+        "K_yorum": "Yeterli",
+        "ozet": "pH 7.80 (Hafif Alkali); EC 0.47 dS/m (Tuzsuz); OM 2.20% (Orta); P2O5 3.50 kg/da (Az); K2O 64.40 kg/da (Yeterli)"
+      },
+      "soil_physical": [],
+      "photos": [
+        "media/areas/p4/p4-01.jpg",
+        "media/areas/p4/p4-02.jpg",
+        "media/areas/p4/p4-03.jpg",
+        "media/areas/p4/p4-04.jpg",
+        "media/areas/p4/p4-05.jpg"
+      ],
+      "cover_photo": "media/areas/p4/p4-01.jpg"
+    },
+    {
+      "code": "P5",
+      "group": "merkez",
+      "has_satellite": true,
+      "slug": "p5",
+      "short_label": "P5",
+      "name": "5 No'lu Parsel",
+      "type": "Üretim / araştırma",
+      "area_da": 32.51,
+      "area_text": "32 da",
+      "current_status": "Ayçiçeği, çeltik ve mısır alanları (1. ürün ayçiçeği Eylül 2026’da hasat edildi)",
+      "notes": "Araştırma konuları ayrıntıya girmeden not olarak gösterilmektedir.",
+      "production_history": [
+        {
+          "yil": "2024",
+          "urunler": "Mısır; Ayçiçeği",
+          "cesitler": "Şeker Mısır; Hira; 2G 23534; Şahin 4259; LG50501 CLP",
+          "alan_kaydi": "21 da",
+          "ekim_dikim": "Mısır (4 çeşit) / 02.07.2024; Ayçiçeği (LG50501 CLP) / 04.04.2024",
+          "gubreleme": "Mısır: 25 kg/da üre; Ayçiçeği: 25 kg/da üre (15.05.2024)",
+          "ilaclama": "Ayçiçeği: Intervix Pro 125 mL/da (06.05.2024)",
+          "sulama": "—",
+          "hasat_verim": "Ayçiçeği: 01.07.2024 hasat; Mısır: 25.10.2024 hasat (5.000–6.000 kg/da silaj)",
+          "genel_not": "—"
+        },
+        {
+          "yil": "2025",
+          "urunler": "Buğday; Mısır; Ayçiçek",
+          "cesitler": "Şahin-Kaleseus ort; TR2259CL; KVS Koleseus",
+          "alan_kaydi": "21 da; 10 da; 9 da (1,5 da süt başak); 3 da; 16,5 da",
+          "ekim_dikim": "06.05.2025 / Mısır; 06.05.2025 / Ayçiçek (TR2259CL, deneme parseli); 03.06.2025 / Mısır (KVS Koleseus)",
+          "gubreleme": "Üre 20 kg/da; 25.06.2025 / Mısır / Üre 25 kg/da (ekimle beraber); 30.06.2025 / Mısır / Üre 20 kg/da",
+          "ilaclama": "20.04.2025 / Buğday / Yukata Pas; 23.05.2025 / Buğday / Yukata Pas Süne; 16.06.2025 / Mısır / Bozkurt; 28.06.2025 / Mısır / Flomax üstten",
+          "sulama": "—",
+          "hasat_verim": "02.07.2025 / Buğday / Dane; 01.08.2025 / Mısır / Silaj; 26.08.2025 / Ayçiçek",
+          "genel_not": "05.03.2025 toprak işleme; 06.06.2025 ekim öncesi hazırlık; 16.06.2025 mısır ara çapa yapıldı."
+        },
+        {
+          "yil": "2026",
+          "urunler": "Ayçiçeği",
+          "cesitler": "Pioneer 130; TR 2242 CL, SUN 2259 CL",
+          "alan_kaydi": "32 da; 8 da; 7 da",
+          "ekim_dikim": "15–17.04.2026 / Ayçiçeği (Pioneer 130); 03.06.2026 / Ayçiçeği (TR 2242 CL, SUN 2259 CL)",
+          "gubreleme": "10.04.2026 / 15-15-15-Zn 20 kg/da; 03.06.2026 / 15-15-15 kompoze 20 kg/da; 14.07.2026 / Üre 10 kg/da",
+          "ilaclama": "23.03.2026 / Intervix Plus 200 mL/da; 10.04.2026 / Beststok 20 mL/da; 03.06.2026 / Çıkış öncesi ot ilacı; 07.07.2026 / Intervix Plus 200 mL/da + Helga Super 100 mL/da",
+          "sulama": "—",
+          "hasat_verim": "Eylül 2026 / 1. ürün ayçiçeği hasadı gerçekleştirildi.",
+          "genel_not": "Üstten ot ve bakım ilaçlaması uygulandı."
+        }
+      ],
+      "soil_chemical": {
+        "analiz_yili": "2026",
+        "numune_sayisi": 1,
+        "pH": 7.8,
+        "pH_yorum": "Hafif Alkali",
+        "EC_dS_m": 0.46,
+        "EC_yorum": "Tuzsuz",
+        "kirec_yuzde": 11.6,
+        "kirec_yorum": "Orta Kireçli",
+        "OM_yuzde": 1.4,
+        "OM_yorum": "Az",
+        "P2O5": 15.8,
+        "P_yorum": "Yeterli",
+        "K2O": 48.5,
+        "K_yorum": "Yeterli",
+        "ozet": "pH 7.80 (Hafif Alkali); EC 0.46 dS/m (Tuzsuz); OM 1.40% (Az); P2O5 15.80 kg/da (Yeterli); K2O 48.50 kg/da (Yeterli)"
+      },
+      "soil_physical": [],
+      "photos": [
+        "media/areas/p5/p5-01.jpg",
+        "media/areas/p5/p5-02.jpg",
+        "media/areas/p5/p5-03.jpg",
+        "media/areas/p5/p5-04.jpg"
+      ],
+      "cover_photo": "media/areas/p5/p5-01.jpg"
+    },
+    {
+      "code": "P6",
+      "group": "merkez",
+      "has_satellite": true,
+      "slug": "p6",
+      "short_label": "P6",
+      "name": "6 No'lu Parsel",
+      "type": "Üretim parseli",
+      "area_da": 26.67,
+      "area_text": "26 da",
+      "current_status": "Yulaf sonrası ikinci ürün ayçiçeği hasadı tamamlandı",
+      "notes": "P3 ve P6 2026 toplam yulaf üretimi parsel bazında bölüştürülmemiştir (57 ton).",
+      "production_history": [
+        {
+          "yil": "2024",
+          "urunler": "Ayçiçeği",
+          "cesitler": "22-59CL",
+          "alan_kaydi": "22,5 da",
+          "ekim_dikim": "Ayçiçeği / 22-59CL / 03.04.2024",
+          "gubreleme": "—",
+          "ilaclama": "Ayçiçeği: Intervix Pro (06.05.2024)",
+          "sulama": "—",
+          "hasat_verim": "29.08.2024 hasat",
+          "genel_not": "—"
+        },
+        {
+          "yil": "2025",
+          "urunler": "Yulaf",
+          "cesitler": "—",
+          "alan_kaydi": "22,5 da; 10 da",
+          "ekim_dikim": "—",
+          "gubreleme": "14.02.2025 / Yulaf / Üre 15 kg/da",
+          "ilaclama": "10.03.2025 / Yulaf / Java Herbisit 70 mL/da",
+          "sulama": "—",
+          "hasat_verim": "28.05.2025 / Yulaf / Silaj (107,7 ton ürün)",
+          "genel_not": "—"
+        },
+        {
+          "yil": "2026",
+          "urunler": "Yulaf; Ayçiçeği",
+          "cesitler": "Kahraman; TR 2242 CL, SUN 2259 CL",
+          "alan_kaydi": "26 da; 24 da",
+          "ekim_dikim": "02.11.2025 / Yulaf (Kahraman); 03.06.2026 / Ayçiçeği (TR 2242 CL, SUN 2259 CL)",
+          "gubreleme": "21.01.2026 / Yulaf / Üre 15 kg/da; 03.06.2026 / Ayçiçeği / 15-15-15 kompoze 20 kg/da; 14.07.2026 / Ayçiçeği / Üre 10 kg/da",
+          "ilaclama": "Mart 2026 / Yulaf / Geniş yapraklı yabancı ot mücadelesi; 20.04.2026 / Yulaf / Pas hastalığı ilaçlaması; 03.06.2026 / Ayçiçeği / Çıkış öncesi yabancı ot ilacı; 07.07.2026 / Ayçiçeği / Intervix Plus 200 mL/da + Helga Super 100 mL/da",
+          "sulama": "—",
+          "hasat_verim": "30–31.05.2026 / Yulaf / Hasat gerçekleştirildi; 21.10.2026 / Ayçiçeği / İkinci ürün hasadı gerçekleştirildi.",
+          "genel_not": "Yulaf hasadı sonrasında alan ayçiçeği ekimi için hazırlandı. P3 ve P6 toplam yulaf üretimi 57 tondur."
+        }
+      ],
+      "soil_chemical": {
+        "analiz_yili": "2024",
+        "numune_sayisi": 2,
+        "pH": 7.9,
+        "pH_yorum": "Hafif Alkali",
+        "EC_dS_m": 0.32,
+        "EC_yorum": "Tuzsuz",
+        "kirec_yuzde": 11.03,
+        "kirec_yorum": "Orta Kireçli",
+        "OM_yuzde": 1.46,
+        "OM_yorum": "Az",
+        "P2O5": 10.11,
+        "P_yorum": "Yeterli",
+        "K2O": 106.31,
+        "K_yorum": "Yeterli",
+        "ozet": "pH 7.90 (Hafif Alkali); EC 0.32 dS/m (Tuzsuz); OM 1.46% (Az); P2O5 10.11 kg/da (Yeterli); K2O 106.31 kg/da (Yeterli)"
+      },
+      "soil_physical": [
+        {
+          "lab_no": "A-30",
+          "derinlik_cm": "0-30",
+          "kil_pct": 24.38,
+          "silt_pct": 32.33,
+          "kum_pct": 43.28,
+          "bunye_sinifi": "Tın",
+          "tarla_kapasitesi_pct": 23.32,
+          "solma_noktasi_pct": 13.92
+        },
+        {
+          "lab_no": "A-31",
+          "derinlik_cm": "30-60",
+          "kil_pct": 24.38,
+          "silt_pct": 30.25,
+          "kum_pct": 45.37,
+          "bunye_sinifi": "Tın",
+          "tarla_kapasitesi_pct": 23.74,
+          "solma_noktasi_pct": 12.79
+        },
+        {
+          "lab_no": "A-32",
+          "derinlik_cm": "60-90",
+          "kil_pct": 28.55,
+          "silt_pct": 26.08,
+          "kum_pct": 45.37,
+          "bunye_sinifi": "Tın",
+          "tarla_kapasitesi_pct": 24.68,
+          "solma_noktasi_pct": 16.67
+        }
+      ],
+      "photos": [
+        "media/areas/p6/p6-01.jpg",
+        "media/areas/p6/p6-02.jpg",
+        "media/areas/p6/p6-03.jpg",
+        "media/areas/p6/p6-04.jpg"
+      ],
+      "cover_photo": "media/areas/p6/p6-01.jpg"
+    },
+    {
+      "code": "P7",
+      "group": "merkez",
+      "has_satellite": true,
+      "slug": "p7",
+      "short_label": "P7",
+      "name": "7 No'lu Parsel",
+      "type": "Üretim / kısmen araştırma",
+      "area_da": 28.72,
+      "area_text": "29 da (2026 kullanım kaydı: 6 da)",
+      "current_status": "Ayçiçeği üretimi ve yulaf araştırma alanı (yulaf hasadı Mayıs 2026’da tamamlandı)",
+      "notes": "2026 kullanım alanı ile krokideki toplam alan farklıdır; not olarak izlenmektedir.",
+      "production_history": [
+        {
+          "yil": "2024",
+          "urunler": "Arpa",
+          "cesitler": "Sultan",
+          "alan_kaydi": "27,5 da",
+          "ekim_dikim": "Arpa / Sultan / 09.11.2024",
+          "gubreleme": "Arpa: 20.20.0 20 kg/da",
+          "ilaclama": "Arpa: Defi 500 mL/da (16.11.2023); Azimut 75 mL/da (29.02.2024); Azimut 500 mL/da (02.05.2024)",
+          "sulama": "—",
+          "hasat_verim": "Arpa: 10.06.2024 hasat (500 kg/da)",
+          "genel_not": "—"
+        },
+        {
+          "yil": "2025",
+          "urunler": "Yulaf; Mısır",
+          "cesitler": "KVS Koleseus",
+          "alan_kaydi": "27,5 da",
+          "ekim_dikim": "03.06.2025 / Mısır (KVS Koleseus)",
+          "gubreleme": "14.02.2025 / Yulaf / Üre 15 kg/da; 25.06.2025 / Mısır / Üre 25 kg/da (ekimle beraber); 30.06.2025 / Mısır / Üre 20 kg/da",
+          "ilaclama": "10.03.2025 / Yulaf / Java Herbisit 70 mL/da; 28.06.2025 / Mısır / Flomax üstten",
+          "sulama": "—",
+          "hasat_verim": "28.05.2025 / Yulaf / Silaj (89,8 ton ürün); 24.09.2025 / Mısır / Dane",
+          "genel_not": "02.06.2025 ekim hazırlığı; 30.06.2025 mısır ara çapa yapıldı."
+        },
+        {
+          "yil": "2026",
+          "urunler": "Yulaf",
+          "cesitler": "—",
+          "alan_kaydi": "29 da; 20 da",
+          "ekim_dikim": "Yulaf",
+          "gubreleme": "21.01.2026 / Yulaf / Üre 15 kg/da",
+          "ilaclama": "Mart 2026 / Yulaf / Geniş yapraklı yabancı ot mücadelesi; 20.04.2026 / Yulaf / Pas hastalığı ilaçlaması",
+          "sulama": "—",
+          "hasat_verim": "30–31.05.2026 / Yulaf / Hasat gerçekleştirildi.",
+          "genel_not": "—"
+        }
+      ],
+      "soil_chemical": {
+        "analiz_yili": "2026",
+        "numune_sayisi": 1,
+        "pH": 7.81,
+        "pH_yorum": "Hafif Alkali",
+        "EC_dS_m": 0.42,
+        "EC_yorum": "Tuzsuz",
+        "kirec_yuzde": 11.9,
+        "kirec_yorum": "",
+        "OM_yuzde": 3.05,
+        "OM_yorum": "İyi",
+        "P2O5": 14.52,
+        "P_yorum": "Fazla",
+        "K2O": 72.08,
+        "K_yorum": "Yeterli",
+        "ozet": "pH 7.81 (Hafif Alkali); EC 0.42 dS/m (Tuzsuz); OM 3.05% (İyi); P2O5 14.52 kg/da (Fazla); K2O 72.08 kg/da (Yeterli)"
+      },
+      "soil_physical": [
+        {
+          "lab_no": "A-33",
+          "derinlik_cm": "0-30",
+          "kil_pct": 18.13,
+          "silt_pct": 26.08,
+          "kum_pct": 55.78,
+          "bunye_sinifi": "Kumlu Tın",
+          "tarla_kapasitesi_pct": 18.87,
+          "solma_noktasi_pct": 11.87
+        },
+        {
+          "lab_no": "A-34",
+          "derinlik_cm": "30-60",
+          "kil_pct": 20.22,
+          "silt_pct": 24.0,
+          "kum_pct": 55.78,
+          "bunye_sinifi": "Kumlu Killi Tın",
+          "tarla_kapasitesi_pct": 18.0,
+          "solma_noktasi_pct": 11.32
+        },
+        {
+          "lab_no": "A-35",
+          "derinlik_cm": "60-90",
+          "kil_pct": 26.47,
+          "silt_pct": 24.0,
+          "kum_pct": 49.53,
+          "bunye_sinifi": "Kumlu Killi Tın",
+          "tarla_kapasitesi_pct": 20.68,
+          "solma_noktasi_pct": 14.14
+        }
+      ],
+      "photos": [
+        "media/areas/p7/p7-01.jpg",
+        "media/areas/p7/p7-02.jpg",
+        "media/areas/p7/p7-03.jpg",
+        "media/areas/p7/p7-04.jpg",
+        "media/areas/p7/p7-05.jpg"
+      ],
+      "cover_photo": "media/areas/p7/p7-01.jpg"
+    },
+    {
+      "code": "P8",
+      "group": "merkez",
+      "has_satellite": true,
+      "slug": "p8",
+      "short_label": "P8",
+      "name": "8 No'lu Parsel",
+      "type": "Araştırma alanı",
+      "area_da": 23.59,
+      "area_text": "23 da",
+      "current_status": "Buğday araştırma alanı",
+      "notes": "Araştırma ağırlıklı parsel olup genel durumu ve uydu serisi birlikte izlenmektedir.",
+      "production_history": [
+        {
+          "yil": "2024",
+          "urunler": "Buğday",
+          "cesitler": "Rumeli",
+          "alan_kaydi": "23 da",
+          "ekim_dikim": "Buğday / Rumeli / 08.11.2023",
+          "gubreleme": "—",
+          "ilaclama": "Buğday: Defi 500 mL/da (16.11.2023); Azimut Pas (07.05.2024)",
+          "sulama": "—",
+          "hasat_verim": "—",
+          "genel_not": "—"
+        },
+        {
+          "yil": "2025",
+          "urunler": "Ayçiçeği",
+          "cesitler": "2259CL",
+          "alan_kaydi": "23 da; 3 da; 3 da",
+          "ekim_dikim": "26.03.2025 / Ayçiçeği (2259CL, araştırma); 16.04.2025 / Ayçiçeği (araştırma)",
+          "gubreleme": "—",
+          "ilaclama": "—",
+          "sulama": "—",
+          "hasat_verim": "26.08.2025 / Ayçiçeği",
+          "genel_not": "Araştırma parseli uygulaması."
+        },
+        {
+          "yil": "2026",
+          "urunler": "Buğday",
+          "cesitler": "—",
+          "alan_kaydi": "23 da; 20 da",
+          "ekim_dikim": "—",
+          "gubreleme": "—",
+          "ilaclama": "20.04.2025 / Yukata Pas; 23.05.2025 / Yukata Pas Süne",
+          "sulama": "—",
+          "hasat_verim": "02.07.2025 / Buğday / Dane",
+          "genel_not": "05.03.2025 toprak işleme; araştırma alanı izleme notları."
+        }
+      ],
+      "soil_chemical": {
+        "analiz_yili": "2024",
+        "numune_sayisi": 1,
+        "pH": 7.57,
+        "pH_yorum": "Hafif Alkali",
+        "EC_dS_m": 0.58,
+        "EC_yorum": "Tuzsuz",
+        "kirec_yuzde": 13.3,
+        "kirec_yorum": "Orta Kireçli",
+        "OM_yuzde": 2.32,
+        "OM_yorum": "Orta",
+        "P2O5": 15.51,
+        "P_yorum": "Fazla",
+        "K2O": 66.4,
+        "K_yorum": "Yeterli",
+        "ozet": "pH 7.57 (Hafif Alkali); EC 0.58 dS/m (Tuzsuz); OM 2.32% (Orta); P2O5 15.51 kg/da (Fazla); K2O 66.40 kg/da (Yeterli)"
+      },
+      "soil_physical": [
+        {
+          "lab_no": "A-36",
+          "derinlik_cm": "0-30",
+          "kil_pct": 24.38,
+          "silt_pct": 26.08,
+          "kum_pct": 49.53,
+          "bunye_sinifi": "Kumlu Killi Tın",
+          "tarla_kapasitesi_pct": 20.13,
+          "solma_noktasi_pct": 13.29
+        },
+        {
+          "lab_no": "A-37",
+          "derinlik_cm": "30-60",
+          "kil_pct": 34.8,
+          "silt_pct": 19.83,
+          "kum_pct": 45.37,
+          "bunye_sinifi": "Kumlu Killi Tın",
+          "tarla_kapasitesi_pct": 23.17,
+          "solma_noktasi_pct": 17.18
+        },
+        {
+          "lab_no": "A-38",
+          "derinlik_cm": "60-90",
+          "kil_pct": 27.08,
+          "silt_pct": 27.08,
+          "kum_pct": 45.83,
+          "bunye_sinifi": "Kumlu Killi Tın",
+          "tarla_kapasitesi_pct": 22.64,
+          "solma_noktasi_pct": 17.08
+        }
+      ],
+      "photos": [
+        "media/areas/p8/p8-01.jpg",
+        "media/areas/p8/p8-02.jpg",
+        "media/areas/p8/p8-03.jpg",
+        "media/areas/p8/p8-04.jpg"
+      ],
+      "cover_photo": "media/areas/p8/p8-01.jpg"
+    },
+    {
+      "code": "BAG",
+      "group": "ozel",
+      "has_satellite": true,
+      "slug": "bag",
+      "short_label": "Bağ",
+      "name": "Bağ Alanı",
+      "type": "Özel alan",
+      "area_da": 3.9,
+      "area_text": "3,58–4 da",
+      "current_status": "Sofralık üzüm üretimi; Mart budama-bakım ve Ağustos–Eylül 2026 hasadı tamamlandı",
+      "notes": "Tesis tarihi 13.04.2018; uydu ile düzenli izlenen çok yıllık alan.",
+      "production_history": [
+        {
+          "yil": "2024",
+          "urunler": "Üzüm",
+          "cesitler": "—",
+          "alan_kaydi": "3,7 da",
+          "ekim_dikim": "Üzüm / 13.04.2018",
+          "gubreleme": "—",
+          "ilaclama": "—",
+          "sulama": "—",
+          "hasat_verim": "—",
+          "genel_not": "—"
+        },
+        {
+          "yil": "2025",
+          "urunler": "Üzüm",
+          "cesitler": "—",
+          "alan_kaydi": "3,7 da",
+          "ekim_dikim": "—",
+          "gubreleme": "—",
+          "ilaclama": "—",
+          "sulama": "—",
+          "hasat_verim": "20.08–23.09.2025 / Üzüm hasadı yapıldı",
+          "genel_not": "—"
+        },
+        {
+          "yil": "2026",
+          "urunler": "Üzüm",
+          "cesitler": "—",
+          "alan_kaydi": "3,7 da",
+          "ekim_dikim": "—",
+          "gubreleme": "—",
+          "ilaclama": "—",
+          "sulama": "—",
+          "hasat_verim": "07.08–04.09.2026 / Üzüm hasadı gerçekleştirildi.",
+          "genel_not": "Mart 2026: Budama ve sezonluk bakım işlemleri yapıldı."
+        }
+      ],
+      "soil_chemical": {},
+      "soil_physical": [],
+      "photos": [
+        "media/areas/bag/bag-01.jpg",
+        "media/areas/bag/bag-02.jpg",
+        "media/areas/bag/bag-03.jpg",
+        "media/areas/bag/bag-04.jpg",
+        "media/areas/bag/bag-05.jpg",
+        "media/areas/bag/bag-06.jpg"
+      ],
+      "cover_photo": "media/areas/bag/bag-01.jpg"
+    },
+    {
+      "code": "KESAN",
+      "group": "ozel",
+      "has_satellite": false,
+      "slug": "kesan",
+      "short_label": "Keşan / Orhaniye",
+      "name": "Keşan / Orhaniye Üretim Alanı",
+      "type": "Dış üretim alanı",
+      "area_da": 270.0,
+      "area_text": "270 da",
+      "current_status": "2026 ayçiçeği hasadı tamamlandı (33,0 ton); Kasım 2026’da Bora çeşidi buğday ekimi ve Defi 80 EC uygulaması yapıldı",
+      "notes": "Merkez yerleşke dışındaki 270 da üretim sahası. (Uydu poligon entegrasyonu 2. aşamada eklenecektir.)",
+      "production_history": [
+        {
+          "yil": "2024",
+          "urunler": "Ayçiçeği",
+          "cesitler": "22-59",
+          "alan_kaydi": "21 da; 260 da",
+          "ekim_dikim": "Ayçiçeği / 22-59 / 08–15.04.2024",
+          "gubreleme": "—",
+          "ilaclama": "Ayçiçeği: Intervix Pro (22.05.2024)",
+          "sulama": "—",
+          "hasat_verim": "Ayçiçeği: 26.08.2024 hasat (~20 ton verim)",
+          "genel_not": "—"
+        },
+        {
+          "yil": "2025",
+          "urunler": "Buğday",
+          "cesitler": "—",
+          "alan_kaydi": "21 da; 260 da",
+          "ekim_dikim": "—",
+          "gubreleme": "13.02.2025 / Buğday / Üre 10 kg/da; 25.03.2025 / Buğday / Üre 10 kg/da",
+          "ilaclama": "28.03.2025 / Revid Max (dar yapraklı ot); 27.05.2025 / Pas ilacı 50 cc",
+          "sulama": "—",
+          "hasat_verim": "30.06–01.07.2025 / Buğday / 10 depo",
+          "genel_not": "—"
+        },
+        {
+          "yil": "2026",
+          "urunler": "Ayçiçeği; Buğday",
+          "cesitler": "TR 2242 CL; Bora",
+          "alan_kaydi": "270 da",
+          "ekim_dikim": "15–17.04.2026 / Ayçiçeği (TR 2242 CL); 21–23.11.2026 / Buğday (Bora)",
+          "gubreleme": "10.04.2026 / Ayçiçeği / 15-15-15-Zn 20 kg/da",
+          "ilaclama": "23.03.2026 / Intervix Plus 200 mL/da; 10.04.2026 / Beststok 20 mL/da; 23.11.2026 / Buğday çıkış öncesi Defi 80 EC herbisit",
+          "sulama": "—",
+          "hasat_verim": "02–03.09.2026 / Ayçiçeği / 33.000 kg (33,0 ton) toplam ürün (122,2 kg/da ortalama verim)",
+          "genel_not": "270 da ayçiçeğinden 33,0 ton hasat sonrası Kasım sonunda Bora buğday ekimi tamamlandı."
+        }
+      ],
+      "soil_chemical": {
+        "analiz_yili": "2024",
+        "numune_sayisi": 5,
+        "pH": 7.49,
+        "pH_yorum": "Hafif Alkali; Nötr",
+        "EC_dS_m": 0.58,
+        "EC_yorum": "Tuzsuz",
+        "kirec_yuzde": 6.76,
+        "kirec_yorum": "Orta Kireçli",
+        "OM_yuzde": 1.37,
+        "OM_yorum": "Az; Çok Az",
+        "P2O5": 2.3,
+        "P_yorum": "Çok Az",
+        "K2O": 71.71,
+        "K_yorum": "Yeterli",
+        "ozet": "pH 7.49 (Hafif Alkali; Nötr); EC 0.58 dS/m (Tuzsuz); OM 1.37% (Az; Çok Az); P2O5 2.30 kg/da (Çok Az); K2O 71.71 kg/da (Yeterli)"
+      },
+      "soil_physical": [],
+      "photos": [
+        "media/areas/kesan/kesan-01.jpg",
+        "media/areas/kesan/kesan-02.jpg",
+        "media/areas/kesan/kesan-03.jpg",
+        "media/areas/kesan/kesan-04.jpg"
+      ],
+      "cover_photo": "media/areas/kesan/kesan-01.jpg"
+    },
+    {
+      "code": "SERA",
+      "group": "ozel",
+      "has_satellite": false,
+      "slug": "sera",
+      "short_label": "Sera",
+      "name": "Seralar",
+      "type": "Özel alan",
+      "area_da": 0.6,
+      "area_text": "2 adet yüksek tünel sera / yaklaşık 600 m²",
+      "current_status": "Sebze üretimi; 30.10.2026’da yaklaşık 2.000 marul fidesi dikildi",
+      "notes": "Salatalık, marul ve kışlık yeşillikler yüksek tünel seralarda izlenmektedir.",
+      "production_history": [
+        {
+          "yil": "2025",
+          "urunler": "Salatalık; Marul; Roka; Tere; Taze sarımsak; Dereotu; Reyhan; Taze soğan; Biber; Çilek",
+          "cesitler": "F1 Maraton; Burhan F1; Çarliston, sivri; Yediveren",
+          "alan_kaydi": "600 m²",
+          "ekim_dikim": "11–17.04.2025 / Salatalık (F1 Maraton); 23.07.2025 / Burhan F1 viyol; 13.08.2025 / Burhan F1 fide dikimi",
+          "gubreleme": "Damlama gübreleme ve bakım uygulamaları",
+          "ilaclama": "13.08.2025 kök çürüklüğü (damlama); 12.09.2025 Nimbecidine 45 g / 300 L; 19.09.2025 Flonicamid + Brandt Super",
+          "sulama": "Damlama sulama",
+          "hasat_verim": "02–04.2025 / Marul 623 adet (₺18.690), Roka 244 adet (₺4.880), Tere 131 adet (₺2.620), Taze sarımsak 62 adet (₺1.240), Dereotu 138 adet (₺2.760), Reyhan 35 adet (₺700), Taze soğan 135 adet (₺2.700); 05–07.2025 Salatalık 2.800 adet + 105+ kg; 06–07.2025 Biber 182 kg (₺5.460); Çilek 24 adet / 0,5 kg (₺1.200)",
+          "genel_not": "Sulama, çapalama, sülük/koltuk alma ve askıya alma işlemleri yapıldı."
+        },
+        {
+          "yil": "2026",
+          "urunler": "Salatalık; Marul; Yeşillikler",
+          "cesitler": "Burhan F1; F1 Maraton",
+          "alan_kaydi": "600 m²",
+          "ekim_dikim": "30.10.2026 / Marul / Yaklaşık 2.000 fide dikildi",
+          "gubreleme": "Sezonluk damlama bakım",
+          "ilaclama": "—",
+          "sulama": "Damlama sulama",
+          "hasat_verim": "Ağustos 2026 / Salatalık hasadı tamamlandı.",
+          "genel_not": "2026 sezonunda sebze üretimine yönelik sulama, bakım, hasat ve genel takip işlemleri yürütüldü."
+        }
+      ],
+      "soil_chemical": {},
+      "soil_physical": [],
+      "photos": [
+        "media/areas/sera/sera-01.jpg",
+        "media/areas/sera/sera-02.jpg",
+        "media/areas/sera/sera-03.jpg",
+        "media/areas/sera/sera-04.jpg",
+        "media/areas/sera/sera-05.jpg",
+        "media/areas/sera/sera-06.jpg",
+        "media/areas/sera/sera-07.jpg",
+        "media/areas/sera/sera-08.jpg"
+      ],
+      "cover_photo": "media/areas/sera/sera-01.jpg"
+    },
+    {
+      "code": "LAVANTA",
+      "group": "ozel",
+      "has_satellite": false,
+      "slug": "lavanta",
+      "short_label": "Lavanta",
+      "name": "Lavanta Alanı",
+      "type": "Özel alan",
+      "area_da": null,
+      "area_text": "Yerleşke özel alanı",
+      "current_status": "Lavanta alanı; yabancı ot temizliği ve bakım takibi",
+      "notes": "Hasat dönemi ve uçucu yağ verimi bilgileri hasat sonrası eklenebilir.",
+      "production_history": [
+        {
+          "yil": "2026",
+          "urunler": "Lavanta",
+          "cesitler": "—",
+          "alan_kaydi": "—",
+          "ekim_dikim": "—",
+          "gubreleme": "—",
+          "ilaclama": "16.03.2026 / Yabancı ot temizliği ve bakım yapıldı.",
+          "sulama": "—",
+          "hasat_verim": "—",
+          "genel_not": "—"
+        }
+      ],
+      "soil_chemical": {},
+      "soil_physical": [],
+      "photos": [
+        "media/areas/lavanta/lavanta-01.jpg",
+        "media/areas/lavanta/lavanta-02.jpg"
+      ],
+      "cover_photo": "media/areas/lavanta/lavanta-01.jpg"
+    },
+    {
+      "code": "YAPAY_MERA",
+      "group": "ozel",
+      "has_satellite": false,
+      "slug": "yapay_mera",
+      "short_label": "Yapay Mera",
+      "name": "Yapay Mera Alanı",
+      "type": "Özel üretim alanı",
+      "area_da": null,
+      "area_text": "P4 alanı içinde (~1–2 da)",
+      "current_status": "Yem bitkisi üretimi; 20.05.2026 biçim ve 130 balya (~2,6 ton) hasadı tamamlandı",
+      "notes": "P4 alanı ile ilişkilidir (uydu serisi P4 üzerinden takip edilebilir).",
+      "production_history": [
+        {
+          "yil": "2026",
+          "urunler": "Yapay mera otu",
+          "cesitler": "—",
+          "alan_kaydi": "P4 alanı içinde",
+          "ekim_dikim": "—",
+          "gubreleme": "—",
+          "ilaclama": "—",
+          "sulama": "—",
+          "hasat_verim": "20.05.2026 / Biçim ve balyalama: 130 balya (~2,6 ton ürün)",
+          "genel_not": "Yaklaşık balya ağırlığı: 20 kg."
+        }
+      ],
+      "soil_chemical": {},
+      "soil_physical": [],
+      "photos": [],
+      "cover_photo": ""
+    },
+    {
+      "code": "DEPO",
+      "group": "ozel",
+      "has_satellite": false,
+      "slug": "depo",
+      "short_label": "Depo / Atölye",
+      "name": "Depo-Atölye",
+      "type": "Altyapı alanı",
+      "area_da": 11.52,
+      "area_text": "11,5 da yerleşke alanı",
+      "current_status": "Makine, ekipman, bakım-onarım ve ambar alanı",
+      "notes": "Altyapı ve makine-ekipman lojistik birimi.",
+      "production_history": [],
+      "soil_chemical": {},
+      "soil_physical": [],
+      "photos": [
+        "media/areas/depo/depo-01.jpg",
+        "media/areas/depo/depo-02.jpg"
+      ],
+      "cover_photo": "media/areas/depo/depo-01.jpg"
+    }
+  ]
+}

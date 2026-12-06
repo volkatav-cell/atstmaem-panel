@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyo
+raw_inputs/
+.DS_Store
+*.tmp
+.ipynb_checkpoints/

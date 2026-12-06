@@ -1,0 +1,104 @@
+{
+  "top": {
+    "drone_merkez": "media/top/drone-merkez-2026.jpg",
+    "alan_haritasi": "media/top/alan-haritasi.jpg"
+  },
+  "general": [
+    "media/general/genel-01.jpg",
+    "media/general/genel-02.jpg",
+    "media/general/genel-03.jpg",
+    "media/general/genel-04.jpg",
+    "media/general/genel-05.jpg",
+    "media/general/genel-06.jpg",
+    "media/general/genel-07.jpg",
+    "media/general/genel-08.jpg",
+    "media/general/genel-09.jpg",
+    "media/general/genel-10.jpg"
+  ],
+  "areas": {
+    "P1": [
+      "media/areas/p1/p1-01.jpg",
+      "media/areas/p1/p1-02.jpg",
+      "media/areas/p1/p1-03.jpg",
+      "media/areas/p1/p1-04.jpg",
+      "media/areas/p1/p1-05.jpg"
+    ],
+    "P2": [
+      "media/areas/p2/p2-01.jpg",
+      "media/areas/p2/p2-02.jpg",
+      "media/areas/p2/p2-03.jpg",
+      "media/areas/p2/p2-04.jpg",
+      "media/areas/p2/p2-05.jpg"
+    ],
+    "P3": [
+      "media/areas/p3/p3-01.jpg",
+      "media/areas/p3/p3-02.jpg",
+      "media/areas/p3/p3-03.jpg",
+      "media/areas/p3/p3-04.jpg"
+    ],
+    "P4": [
+      "media/areas/p4/p4-01.jpg",
+      "media/areas/p4/p4-02.jpg",
+      "media/areas/p4/p4-03.jpg",
+      "media/areas/p4/p4-04.jpg",
+      "media/areas/p4/p4-05.jpg"
+    ],
+    "P5": [
+      "media/areas/p5/p5-01.jpg",
+      "media/areas/p5/p5-02.jpg",
+      "media/areas/p5/p5-03.jpg",
+      "media/areas/p5/p5-04.jpg"
+    ],
+    "P6": [
+      "media/areas/p6/p6-01.jpg",
+      "media/areas/p6/p6-02.jpg",
+      "media/areas/p6/p6-03.jpg",
+      "media/areas/p6/p6-04.jpg"
+    ],
+    "P7": [
+      "media/areas/p7/p7-01.jpg",
+      "media/areas/p7/p7-02.jpg",
+      "media/areas/p7/p7-03.jpg",
+      "media/areas/p7/p7-04.jpg",
+      "media/areas/p7/p7-05.jpg"
+    ],
+    "P8": [
+      "media/areas/p8/p8-01.jpg",
+      "media/areas/p8/p8-02.jpg",
+      "media/areas/p8/p8-03.jpg",
+      "media/areas/p8/p8-04.jpg"
+    ],
+    "BAG": [
+      "media/areas/bag/bag-01.jpg",
+      "media/areas/bag/bag-02.jpg",
+      "media/areas/bag/bag-03.jpg",
+      "media/areas/bag/bag-04.jpg",
+      "media/areas/bag/bag-05.jpg",
+      "media/areas/bag/bag-06.jpg"
+    ],
+    "KESAN": [
+      "media/areas/kesan/kesan-01.jpg",
+      "media/areas/kesan/kesan-02.jpg",
+      "media/areas/kesan/kesan-03.jpg",
+      "media/areas/kesan/kesan-04.jpg"
+    ],
+    "SERA": [
+      "media/areas/sera/sera-01.jpg",
+      "media/areas/sera/sera-02.jpg",
+      "media/areas/sera/sera-03.jpg",
+      "media/areas/sera/sera-04.jpg",
+      "media/areas/sera/sera-05.jpg",
+      "media/areas/sera/sera-06.jpg",
+      "media/areas/sera/sera-07.jpg",
+      "media/areas/sera/sera-08.jpg"
+    ],
+    "LAVANTA": [
+      "media/areas/lavanta/lavanta-01.jpg",
+      "media/areas/lavanta/lavanta-02.jpg"
+    ],
+    "DEPO": [
+      "media/areas/depo/depo-01.jpg",
+      "media/areas/depo/depo-02.jpg"
+    ]
+  }
+}

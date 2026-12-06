@@ -1,0 +1,43 @@
+name: Haftalık ATSTMAEM Uydu & Hava Güncellemesi
+
+on:
+  schedule:
+    # Her Pazartesi 03:00 UTC (06:00 Türkiye saati) — sıfır AI kotası, ücretsiz GitHub Actions
+    - cron: '0 3 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-portal:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Depoyu indir
+        uses: actions/checkout@v4
+
+      - name: Python 3.12 kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Bağımlılıkları yükle
+        run: pip install -r requirements.txt
+
+      - name: Sentinel-2, Open-Meteo ve birleşik paneli güncelle (artımlı mod)
+        env:
+          OPS_SHEET_CSV_URL: ${{ vars.OPS_SHEET_CSV_URL }}
+        run: python scripts/update_all.py --base-dir . --incremental
+
+      - name: Değişiklik varsa kaydet ve yayınla
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "atstmaem-bot"
+            git config user.email "atstmaem-bot@users.noreply.github.com"
+            git add data/ docs/ ATSTMAEM_Dijital_Parsel_Panosu.html
+            git commit -m "chore: haftalık otomatik uydu, hava ve panel güncellemesi"
+            git push
+          else
+            echo "Yeni değişiklik yok; depo zaten güncel."
+          fi
