@@ -806,7 +806,7 @@ HTML_SHELL = r"""<!DOCTYPE html>
         <h1 class="page-title">Üretim, İşletme &amp; Uzaktan Algılama Bilgi Paneli</h1>
         <p class="page-sub">
           Enstitü merkez parselleri (<strong>9 parsel · 232,2 da</strong>) ve dış/özel üretim alanları (<strong>Keşan 270 da</strong>, Sera, Lavanta, Yapay Mera, Depo) için
-          üretim kayıtları, toprak analizleri, <strong>${SITE.meta.n_clear_dates} bulutsuz Sentinel-2 uydu geçişi</strong> ve Kırklareli tarımsal meteoroloji verileri tek ekranda.
+          üretim kayıtları, toprak analizleri, <strong>${SITE.meta.n_clear_dates} bulutsuz Sentinel-2 uydu geçişi</strong> ve Open-Meteo (ERA5/ECMWF model tabanlı) Kırklareli tarımsal meteoroloji verileri tek ekranda.
         </p>
 
         <div class="grid-2" style="margin-bottom:18px;">
@@ -839,7 +839,7 @@ HTML_SHELL = r"""<!DOCTYPE html>
           <div class="kpi-card">
             <div class="kpi-label">Son Uydu &amp; Hava</div>
             <div class="kpi-val" style="font-size:21px;">${SITE.meta.latest_s2_date}</div>
-            <div class="kpi-sub">Hava gözlem: ${wKpi.obs_end_date} · 2026 Yağış ${fmtNum(wKpi.ytd_2026_precip_mm, 0)} mm</div>
+            <div class="kpi-sub">Open-Meteo (model): ${wKpi.obs_end_date} · 2026 Yağış ${fmtNum(wKpi.ytd_2026_precip_mm, 0)} mm</div>
           </div>
         </div>
 
@@ -880,7 +880,7 @@ HTML_SHELL = r"""<!DOCTYPE html>
                 <span class="nav-pill">Aç →</span>
               </button>
               <button class="nav-btn active" onclick="goHash('hava')">
-                <span class="nav-left"><span class="nav-dot"></span><span>Kırklareli Hava Durumu, ET₀ Su Dengesi &amp; İlaçlama Penceresi</span></span>
+                <span class="nav-left"><span class="nav-dot"></span><span>Hava Durumu, ET₀ Su Dengesi &amp; İlaçlama (Open-Meteo Model)</span></span>
                 <span class="nav-pill">Aç →</span>
               </button>
               <button class="nav-btn active" onclick="goHash('islemler')">
@@ -916,6 +916,31 @@ HTML_SHELL = r"""<!DOCTYPE html>
           </div>
         </div>
 
+        <div class="card">
+          <div class="card-header">
+            <h2 class="card-title">Veri Kaynakları &amp; Metodoloji Notu</h2>
+            <span class="badge b-warn">Şeffaf Kaynak Bildirimi</span>
+          </div>
+          <div class="grid-2" style="gap:12px;">
+            <div class="info-box">
+              <strong style="color:var(--warn);">Meteoroloji &amp; İklim (Kurum İstasyonu Değildir)</strong>
+              <p style="margin:6px 0 0;font-size:12.5px;line-height:1.55;color:var(--muted);">
+                Merkez arazi koordinatı (<strong>41,701°K, 27,212°D</strong>) için <strong>Open-Meteo Historical Weather API</strong>
+                (ECMWF <strong>ERA5 / ERA5-Land</strong> grid reanaliz modeli, 2021–günümüz) ve <strong>Open-Meteo Forecast API</strong>
+                (ECMWF IFS / DWD ICON / GFS sayısal hava tahmini, son 14 gün + 7 günlük tahmin) verileridir; ET₀ (FAO-56) modelden türetilir.
+                Enstitü yerel istasyonundan veya MGM yer ölçümünden alınmamıştır; resmî/deneme düzeyinde ölçümler için kurum istasyonu esas alınmalıdır.
+              </p>
+            </div>
+            <div class="info-box">
+              <strong style="color:var(--green-strong);">Uydu, Toprak &amp; Üretim Kayıtları</strong>
+              <p style="margin:6px 0 0;font-size:12.5px;line-height:1.55;color:var(--muted);">
+                <strong>Uydu &amp; Homojenlik:</strong> ESA Copernicus <strong>Sentinel-2 L2A</strong> (10 m yüzey yansıması) görüntüleri <strong>Element84 Earth Search STAC API</strong> üzerinden bulut maskeli (&lt; %45) işlenmiştir.<br/>
+                <strong>Toprak, Parsel &amp; İşlemler:</strong> Kırklareli ATSTMAEM laboratuvar analizleri, parsel krokileri, saha fotoğrafları ve kurumsal tarımsal işlem kayıtlarıdır.
+              </p>
+            </div>
+          </div>
+        </div>
+
         ${genPhotos.length ? `<div class="card">
           <div class="card-header">
             <h2 class="card-title">Genel Saha Galerisi</h2>
@@ -931,7 +956,7 @@ HTML_SHELL = r"""<!DOCTYPE html>
     function downloadButtonsHtml() {
       const files = [
         ["sentinel2_timeseries.csv", "Sentinel-2 Zaman Serisi (CSV)"],
-        ["weather_daily_2021_2026.csv", "Günlük Meteoroloji 2021–2026 (CSV)"],
+        ["weather_daily_2021_2026.csv", "Open-Meteo Günlük Model Verisi 2021–2026 (CSV)"],
         ["parcel_homogeneity_summary.csv", "Homojenlik Özeti (CSV)"],
         ["tarimsal_islemler.csv", "Tarımsal İşlemler (CSV)"],
         ["parcels.geojson", "Parsel Sınırları (GeoJSON)"],
@@ -1154,18 +1179,32 @@ HTML_SHELL = r"""<!DOCTYPE html>
       const mNames = ["Oca","Şub","Mar","Nis","May","Haz","Tem","Ağu","Eyl","Eki","Kas","Ara"];
 
       return `
-        <div class="eyebrow">Open-Meteo Kırklareli · Günlük Gözlem + Tahmin</div>
+        <div class="eyebrow">Open-Meteo API (ERA5 / ECMWF Model Verisi) · Kurum İstasyonu Değildir</div>
         <h1 class="page-title">Hava Durumu, ET₀ Su Dengesi &amp; İlaçlama Penceresi</h1>
         <p class="page-sub">
-          Kurumdaki meteoroloji verilerine ek olarak kesintisiz günlük yağış, minimum/maksimum sıcaklık, referans evapotranspirasyon (ET₀),
-          büyüme derece günleri (GDD taban 8 °C) ve rüzgâr/yağışa göre ilaçlama uygunluğu.
+          Enstitü merkez parselleri koordinatı (<strong>41,701°K, 27,212°D</strong>) için <strong>Open-Meteo</strong> üzerinden çekilen grid/model tabanlı
+          günlük yağış, sıcaklık, FAO-56 referans evapotranspirasyon (ET₀), büyüme derece günleri (GDD taban 8 °C) ve 7 günlük ilaçlama uygunluk özetleri.
         </p>
+
+        <div class="card" style="background:var(--panel-2);border-color:rgba(229,184,105,0.42);margin-bottom:16px;">
+          <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:6px;">
+            <span class="badge b-warn">Veri Kaynağı Uyarısı</span>
+            <strong style="font-size:13px;color:var(--ink);">Bu veriler kurumumuzun meteoroloji istasyonundan (veya MGM yer istasyonundan) alınmamıştır.</strong>
+          </div>
+          <p style="margin:0;font-size:12.5px;line-height:1.55;color:var(--muted);">
+            <strong>Geçmiş seri (2021–günümüz):</strong> Open-Meteo Historical Weather API (<em>archive-api.open-meteo.com</em>) üzerinden
+            <strong>ECMWF ERA5 / ERA5-Land</strong> reanaliz modelleriyle üretilen grid tabanlı günlük seridir.<br/>
+            <strong>Son 14 gün ve 7 günlük tahmin:</strong> Open-Meteo Forecast API (<em>api.open-meteo.com</em>) sayısal hava tahmin modellerinden (ECMWF IFS / DWD ICON / GFS) sağlanır;
+            ET₀ değeri FAO-56 Penman-Monteith formülüyle model verilerinden türetilir.
+            Ön izleme ve tarımsal planlama amaçlıdır; resmî veya deneme bazlı iklim analizlerinde <strong>ATSTMAEM yerel meteoroloji istasyonu / MGM ölçümleri</strong> esas alınmalıdır.
+          </p>
+        </div>
 
         <div class="grid-4" style="margin-bottom:16px;">
           <div class="kpi-card">
-            <div class="kpi-label">Son Gözlem Tarihi</div>
+            <div class="kpi-label">Son Model Veri Tarihi</div>
             <div class="kpi-val" style="font-size:22px;">${esc(k.obs_end_date)}</div>
-            <div class="kpi-sub">Arşiv + güncel akış</div>
+            <div class="kpi-sub">Open-Meteo (ERA5 + tahmin akışı)</div>
           </div>
           <div class="kpi-card">
             <div class="kpi-label">Son 14 Gün Yağış / ET₀</div>
